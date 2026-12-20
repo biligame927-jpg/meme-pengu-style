@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-cfg-title>[COIN NAME] | Community-led meme coin</title>
+<meta name="description" content="[COIN NAME] ([$TICKER]) — a community-led meme coin with a community airdrop for PENGU holders." />
+<meta property="og:title" content="[COIN NAME] | Community-led meme coin" />
+<meta property="og:description" content="A community-led meme coin with a community airdrop for PENGU holders." />
+<link rel="icon" data-favicon href="assets/pengu-mascot.png" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="preview-bar">Preview build · Name, ticker, contract and stats are placeholders for review</div>
+
+<!-- 1. NAV -->
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="Home">
+      <img data-mascot src="assets/pengu-mascot.png" alt="" class="brand-logo" />
+      <span class="brand-name" data-cfg="coinName">[COIN NAME]</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#token">Token</a>
+      <a href="#stats">Stats</a>
+      <a href="#airdrop">Airdrop</a>
+      <a href="#community">Community</a>
+      <a href="#how-to-buy">How to buy</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="social-icon" data-social="x" href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.2 3.9H5.4L17.8 20z"/></svg></a>
+      <a class="social-icon" data-social="telegram" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.6c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9-8.1c.4-.3-.1-.5-.6-.2L6.3 13 1.5 11.5c-1-.3-1.1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg></a>
+      <a class="btn btn-primary btn-sm" data-buy href="#how-to-buy">Buy <span data-cfg="ticker">[$TICKER]</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- 2. HERO -->
+<section class="hero">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="pill">❄️ Community-led meme coin · <span data-cfg="chain">[CHAIN]</span></span>
+      <h1><span data-cfg="coinName">[COIN NAME]</span><br /><span class="grad">made by the community,<br />for the community.</span></h1>
+      <p class="lead">A cheerful, community-first meme coin with good vibes at its core — and a <strong>community-led airdrop for PENGU holders</strong>.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" data-buy href="#how-to-buy">Buy <span data-cfg="ticker">[$TICKER]</span></a>
+        <a class="btn btn-ghost" data-social="telegram" href="#community">Join community</a>
+      </div>
+      <div class="ca-box">
+        <span class="ca-label">Contract</span>
+        <code class="ca-value" data-cfg="contractAddress">[CONTRACT ADDRESS]</code>
+        <button class="ca-copy" id="copyCa" type="button">Copy</button>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="hero-blob"></div>
+      <img data-mascot src="assets/pengu-mascot.png" alt="[COIN NAME] mascot" class="hero-mascot float" />
+      <div class="float-card fc1 float-slow"><span>🎁</span> Airdrop for PENGU holders</div>
+      <div class="float-card fc2 float-slow delay"><span>💙</span> Community-led</div>
+    </div>
+  </div>
+  <div class="wave" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 40 C240 90 480 0 720 30 C960 60 1200 90 1440 40 L1440 80 L0 80 Z" fill="#ffffff"/></svg></div>
+</section>
+
+<!-- 3. INFLUENCE STATS -->
+<section class="section influence" id="influence">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Community reach</span>
+      <h2>Growing together, one meme at a time</h2>
+      <p>Live community numbers will appear here once our channels are launched.</p>
+    </div>
+    <div class="stat-grid three">
+      <div class="stat-card">
+        <div class="stat-icon">𝕏</div>
+        <div class="stat-num" data-stat="influence.xFollowers">TBA</div>
+        <div class="stat-label">X followers</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">💬</div>
+        <div class="stat-num" data-stat="influence.communityMembers">TBA</div>
+        <div class="stat-label">Community members</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">✨</div>
+        <div class="stat-num" data-stat="influence.memeViews">TBA</div>
+        <div class="stat-label">Meme &amp; GIF views</div>
+      </div>
+    </div>
+    <p class="sample-note" data-sample-note hidden>Sample data — for preview only</p>
+  </div>
+</section>
+
+<!-- 4. TOKEN INTRO -->
+<section class="section token-intro" id="token">
+  <div class="container two-col">
+    <div class="art-side">
+      <div class="art-circle"></div>
+      <img data-mascot src="assets/pengu-mascot.png" alt="" class="side-mascot float" />
+    </div>
+    <div>
+      <span class="eyebrow">The <span data-cfg="ticker">[$TICKER]</span> token</span>
+      <h2>Meet <span data-cfg="coinName">[COIN NAME]</span></h2>
+      <p class="body-lg"><span data-cfg="coinName">[COIN NAME]</span> (<span data-cfg="ticker">[$TICKER]</span>) is a community-led meme coin built around one idea: crypto should be fun, friendly and open to everyone. Our little mascot stands for good vibes, creativity and a community that shows up for each other.</p>
+      <p class="body-lg">As a thank-you to one of the most creative communities in crypto, a portion of the supply is planned to be shared with PENGU holders through a community-led airdrop.</p>
+      <div class="available-on">
+        <span>Available on</span>
+        <div class="chip-row">
+          <span class="chip">[DEX]</span>
+          <span class="chip">[Exchange]</span>
+          <span class="chip">[Wallet]</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. TOKEN STATS -->
+<section class="section stats-section" id="stats">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow"><span data-cfg="ticker">[$TICKER]</span> Stats</span>
+      <h2>On-chain numbers</h2>
+      <p>Holder, burn and supply data will be shown here after launch.</p>
+    </div>
+    <div class="stats-layout">
+      <div class="chart-card">
+        <div class="chart-title"><span data-cfg="ticker">[$TICKER]</span> holders over time</div>
+        <div class="chart" id="holderChart">
+          <svg viewBox="0 0 600 260" preserveAspectRatio="none" aria-hidden="true">
+            <g stroke="#d6ecf8" stroke-width="1">
+              <line x1="40" y1="30" x2="590" y2="30"/><line x1="40" y1="80" x2="590" y2="80"/>
+              <line x1="40" y1="130" x2="590" y2="130"/><line x1="40" y1="180" x2="590" y2="180"/>
+              <line x1="40" y1="230" x2="590" y2="230"/>
+            </g>
+            <path id="trendPath" d="" fill="none" stroke="#3aa6e0" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <div class="chart-empty" id="chartEmpty">
+            <img data-mascot src="assets/pengu-mascot.png" alt="" />
+            <span>Holder chart coming soon</span>
+          </div>
+        </div>
+      </div>
+      <div class="stat-stack">
+        <div class="stat-card left">
+          <div class="stat-label"><span data-cfg="ticker">[$TICKER]</span> holders</div>
+          <div class="stat-num" data-stat="token.holders">TBA</div>
+        </div>
+        <div class="stat-card left">
+          <div class="stat-label"><span data-cfg="ticker">[$TICKER]</span> burned</div>
+          <div class="stat-num" data-stat="token.burned">TBA</div>
+          <div class="stat-sub"><span data-stat="token.burnedPct">—</span> of total supply</div>
+        </div>
+        <div class="stat-card left">
+          <div class="stat-label">Total supply</div>
+          <div class="stat-num" data-stat="token.totalSupply">TBA</div>
+        </div>
+      </div>
+    </div>
+    <p class="sample-note" data-sample-note hidden>Sample data — for preview only</p>
+  </div>
+</section>
+
+<!-- 6. HOW TO BUY -->
+<section class="section howto" id="how-to-buy">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">How to buy</span>
+      <h2>Get <span data-cfg="ticker">[$TICKER]</span> in 3 steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Set up a wallet</h3>
+        <p>Download a wallet that supports <span data-cfg="chain">[CHAIN]</span> and keep your recovery phrase private. We will never ask for it.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Get <span data-cfg="chain">[CHAIN]</span> native coin</h3>
+        <p>Buy the native coin of <span data-cfg="chain">[CHAIN]</span> on an exchange and send it to your wallet. Keep a little extra for network fees.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Swap for <span data-cfg="ticker">[$TICKER]</span></h3>
+        <p>Open <span data-cfg="chain-dex">[DEX]</span>, paste the official contract address shown on this site, and swap.</p>
+        <div class="ca-box small">
+          <code class="ca-value" data-cfg="contractAddress">[CONTRACT ADDRESS]</code>
+          <button class="ca-copy" data-copy-ca type="button">Copy</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. TOKENOMICS -->
+<section class="section tokenomics" id="tokenomics">
+  <div class="container two-col">
+    <div>
+      <span class="eyebrow">Tokenomics</span>
+      <h2>How <span data-cfg="ticker">[$TICKER]</span> is shared</h2>
+      <p class="body-lg">The allocation below is a placeholder layout. Final percentages will be published before launch.</p>
+      <ul class="alloc-list" id="allocList"></ul>
+    </div>
+    <div class="donut-wrap">
+      <div class="donut" id="donut">
+        <div class="donut-hole">
+          <img data-mascot src="assets/pengu-mascot.png" alt="" />
+          <span data-cfg="ticker">[$TICKER]</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. AIRDROP -->
+<section class="section airdrop" id="airdrop">
+  <div class="container">
+    <div class="airdrop-card">
+      <div class="airdrop-head">
+        <div>
+          <span class="pill light">由社区发起 · Community-initiated</span>
+          <h2>Community-led airdrop<br />for PENGU holders</h2>
+          <p class="body-lg">Our community is planning to airdrop <span data-cfg="ticker">[$TICKER]</span> to PENGU holders as a thank-you for the creativity and good vibes they bring to crypto. Details will be announced on our official channels.</p>
+          <div class="status-row">
+            <span class="status"><span class="dot"></span> Status: <strong data-cfg="airdrop.status">Coming soon</strong></span>
+            <span class="status plain">Snapshot: <strong data-cfg="airdrop.snapshotDate">[SNAPSHOT DATE]</strong></span>
+          </div>
+        </div>
+        <img data-mascot src="assets/pengu-mascot.png" alt="" class="airdrop-mascot float" />
+      </div>
+
+      <div class="airdrop-grid">
+        <div class="airdrop-box">
+          <h3>Eligibility</h3>
+          <p data-cfg="airdrop.eligibility">[ELIGIBILITY RULES — to be announced]</p>
+          <p class="muted">Eligibility will be based on a snapshot of PENGU holders. The exact rules and date will be posted before the snapshot.</p>
+        </div>
+        <div class="airdrop-box">
+          <h3>How it will work</h3>
+          <ol class="how-list">
+            <li><span>1</span><div><strong>Follow the announcements</strong><p>Join our X and Telegram to hear when the snapshot and rules are confirmed.</p></div></li>
+            <li><span>2</span><div><strong>Snapshot of PENGU holders</strong><p>PENGU holdings are recorded at the announced snapshot date: <span data-cfg="airdrop.snapshotDate">[SNAPSHOT DATE]</span>.</p></div></li>
+            <li><span>3</span><div><strong>Distribution details published</strong><p>How and when <span data-cfg="ticker">[$TICKER]</span> is distributed will be explained on our official channels.</p></div></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="safety-note">
+        <strong>🛡️ Stay safe:</strong> We will never ask for your seed phrase or private key, and we will never ask you to sign a transaction to receive the airdrop. Only trust links posted on our official X and Telegram.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. COMMUNITY -->
+<section class="section community" id="community">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Community &amp; ecosystem</span>
+      <h2>Built by the community</h2>
+      <p>Memes, art and events made by holders — share yours with us.</p>
+    </div>
+    <div class="comm-grid">
+      <div class="comm-card"><div class="comm-emoji">😂</div><h3>Meme contest</h3><p>Community meme challenges with shout-outs for the best entries.</p><span class="tag">Coming soon</span></div>
+      <div class="comm-card"><div class="comm-emoji">🎨</div><h3>Fan art</h3><p>Draw our mascot your way and get featured on our channels.</p><span class="tag">Coming soon</span></div>
+      <div class="comm-card"><div class="comm-emoji">🎁</div><h3>Community events</h3><p>AMAs, giveaways and holder events hosted by the community.</p><span class="tag">Coming soon</span></div>
+      <div class="comm-card"><div class="comm-emoji">🧸</div><h3>Merch &amp; collectibles</h3><p>Ideas for mascot merch and collectibles, shaped by holder votes.</p><span class="tag">Planned</span></div>
+    </div>
+    <div class="center">
+      <a class="btn btn-primary" data-social="telegram" href="#">Join the community</a>
+    </div>
+  </div>
+</section>
+
+<!-- 10. TIMELINE -->
+<section class="section timeline-section" id="timeline">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Roadmap &amp; listings</span>
+      <h2>Collabs, listings &amp; milestones</h2>
+    </div>
+    <ol class="timeline">
+      <li><span class="tl-date">[DATE]</span><div class="tl-body"><h3>Community launch</h3><p>Website, X and Telegram go live.</p></div></li>
+      <li><span class="tl-date">[DATE]</span><div class="tl-body"><h3>Token launch</h3><p><span data-cfg="ticker">[$TICKER]</span> goes live on <span data-cfg="chain">[CHAIN]</span>.</p></div></li>
+      <li><span class="tl-date">[DATE]</span><div class="tl-body"><h3>Airdrop snapshot for PENGU holders</h3><p>Snapshot date: <span data-cfg="airdrop.snapshotDate">[SNAPSHOT DATE]</span>.</p></div></li>
+      <li><span class="tl-date">[DATE]</span><div class="tl-body"><h3>Listings &amp; collaborations</h3><p>[Listing / collaboration announcement]</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 11. PARTNERS -->
+<section class="section partners" id="partners">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Ecosystem</span>
+      <h2>Where to find us</h2>
+      <p>Exchanges, wallets and trackers will be listed here once confirmed.</p>
+    </div>
+    <div class="logo-wall">
+      <span>[DEX]</span><span>[Exchange]</span><span>[Wallet]</span><span>[Tracker]</span><span>[Explorer]</span>
+      <span>[Bridge]</span><span>[Analytics]</span><span>[Marketplace]</span><span>[Launchpad]</span><span>[Partner]</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 12. FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img data-mascot src="assets/pengu-mascot.png" alt="" />
+        <div>
+          <div class="brand-name" data-cfg="coinName">[COIN NAME]</div>
+          <div class="muted">Community-led meme coin · Community airdrop for PENGU holders</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#token">Token</a><a href="#stats">Stats</a><a href="#airdrop">Airdrop</a><a href="#community">Community</a><a href="#how-to-buy">How to buy</a>
+      </div>
+      <div class="footer-social">
+        <a class="social-icon" data-social="x" href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.2 3.9H5.4L17.8 20z"/></svg></a>
+        <a class="social-icon" data-social="telegram" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.6c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9-8.1c.4-.3-.1-.5-.6-.2L6.3 13 1.5 11.5c-1-.3-1.1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-ca">
+      <span class="ca-label">Contract</span>
+      <code class="ca-value" data-cfg="contractAddress">[CONTRACT ADDRESS]</code>
+      <button class="ca-copy" data-copy-ca type="button">Copy</button>
+    </div>
+    <p class="disclaimer"><strong>Risk disclaimer:</strong> <span data-cfg="ticker">[$TICKER]</span> is a meme coin created for entertainment and community purposes. It has no intrinsic value or expectation of financial return. Crypto assets are highly volatile and you may lose everything you put in. Nothing on this site is financial, investment or legal advice. Always do your own research and verify the contract address before buying.</p>
+    <p class="copyright">© <span id="year">2026</span> <span data-cfg="coinName">[COIN NAME]</span> community. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Copied!</div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
