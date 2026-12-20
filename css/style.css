@@ -250,3 +250,208 @@ p{margin:0 0 1em}
 /* Holder-provided square penguin image: round off the square background (image pixels unchanged) */
 img[data-mascot][src$="pengu-mascot.png"]{border-radius:22%;object-fit:cover}
 img.brand-logo[src$="pengu-mascot.png"],img[data-favicon]{border-radius:50%}
+
+/* ===== v2: many penguins ===== */
+.pg{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Hero huddle */
+.huddle-hero{min-height:500px}
+.huddle-hero .hero-mascot{width:min(330px,64%);z-index:3}
+.hh{position:absolute;z-index:2;border-radius:26%;overflow:hidden;border:5px solid #fff;box-shadow:0 14px 30px rgba(29,127,184,.25);background:#fff}
+.hh1{width:27%;aspect-ratio:1;left:0;top:4%;transform:rotate(-8deg)}
+.hh2{width:25%;aspect-ratio:1;right:0;top:0;transform:rotate(8deg)}
+.hh3{width:24%;aspect-ratio:1;left:-3%;bottom:14%;transform:rotate(6deg)}
+.hh4{width:26%;aspect-ratio:1;right:-3%;bottom:10%;transform:rotate(-6deg)}
+.hh5{width:20%;aspect-ratio:1;left:16%;bottom:-2%;transform:rotate(-4deg);z-index:4}
+.hh6{width:20%;aspect-ratio:1;right:15%;bottom:-4%;transform:rotate(5deg);z-index:4}
+.hh.float-slow{animation-name:floatSlowRot}
+@keyframes floatSlowRot{0%,100%{translate:0 0}50%{translate:0 -8px}}
+
+/* Marquee */
+.marquee-sec{background:#fff;padding:10px 0 40px;overflow:hidden;display:grid;gap:16px}
+.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-track{display:flex;gap:16px;width:max-content;padding:6px 0}
+.mq-left .mq-track{animation:mqL 60s linear infinite}
+.mq-right .mq-track{animation:mqR 60s linear infinite}
+.mq:hover .mq-track{animation-play-state:paused}
+@keyframes mqL{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 8px))}}
+@keyframes mqR{from{transform:translateX(calc(-50% - 8px))}to{transform:translateX(0)}}
+.mq-item{flex:none;width:132px;height:132px;border-radius:28px;overflow:hidden;border:4px solid #fff;box-shadow:0 8px 20px rgba(29,127,184,.18);outline:1.5px solid #d8eefb}
+.mq-item:nth-child(even){transform:rotate(3deg) translateY(4px)}
+.mq-item:nth-child(odd){transform:rotate(-3deg)}
+@media (prefers-reduced-motion:reduce){.mq-track{animation:none!important}}
+
+/* Token intro cluster */
+.side-pg{position:absolute;border-radius:26%;overflow:hidden;border:4px solid #fff;box-shadow:0 10px 24px rgba(29,127,184,.22);z-index:2}
+.sp1{width:30%;aspect-ratio:1;left:2%;top:6%}
+.sp2{width:28%;aspect-ratio:1;right:2%;top:14%}
+.sp3{width:26%;aspect-ratio:1;left:8%;bottom:2%}
+.token-intro .side-mascot{z-index:1}
+
+/* Steps */
+.step-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.step-top .step-num{margin-bottom:0}
+.step-pg{width:92px;height:92px;border-radius:26%;overflow:hidden;border:4px solid #fff;box-shadow:0 8px 18px rgba(29,127,184,.2)}
+
+/* Tokenomics */
+.donut-wrap{position:relative}
+.donut-pg{position:absolute;width:24%;aspect-ratio:1;border-radius:26%;overflow:hidden;border:4px solid #fff;box-shadow:0 10px 24px rgba(29,127,184,.22);z-index:2}
+.dp1{left:2%;top:4%}
+.dp2{right:2%;bottom:4%}
+
+/* Airdrop group */
+.airdrop-group{position:relative;height:250px;width:100%;max-width:380px;justify-self:center}
+.ag{position:absolute;bottom:20px;border-radius:26%;overflow:hidden;border:4px solid #fff;box-shadow:0 14px 26px rgba(10,60,100,.3)}
+.ag1{width:27%;aspect-ratio:1;left:0;bottom:10px;transform:rotate(-8deg)}
+.ag2{width:27%;aspect-ratio:1;right:0;bottom:10px;transform:rotate(8deg)}
+.ag3{width:44%;aspect-ratio:1;left:28%;bottom:34px;z-index:3}
+.ag4{width:25%;aspect-ratio:1;left:8%;bottom:120px;transform:rotate(-5deg);z-index:1}
+.ag5{width:25%;aspect-ratio:1;right:8%;bottom:120px;transform:rotate(5deg);z-index:1}
+.ag img[data-mascot]{border-radius:0!important}
+
+/* Huddle wall */
+.huddle{background:linear-gradient(180deg,#f3fbff,#e6f6ff)}
+.wall{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.wall-card{margin:0;aspect-ratio:1;border-radius:24px;overflow:hidden;border:4px solid #fff;box-shadow:0 10px 24px rgba(29,127,184,.16);background:#fff;transition:transform .25s,box-shadow .25s;transform:rotate(var(--r,0))}
+.wall-card:hover{transform:rotate(0) scale(1.06) translateY(-4px);box-shadow:0 16px 34px rgba(29,127,184,.28);z-index:2;position:relative}
+
+/* Community cards */
+.comm-pg{width:96px;height:96px;border-radius:26%;overflow:hidden;border:4px solid #fff;box-shadow:0 8px 18px rgba(29,127,184,.18);margin:0 auto 14px}
+
+/* About */
+.about{background:#fff}
+.collage{position:relative;min-height:460px}
+.col-pg{position:absolute;border-radius:26px;overflow:hidden;border:5px solid #fff;box-shadow:0 14px 30px rgba(29,127,184,.2)}
+.c1{width:42%;aspect-ratio:1;left:4%;top:2%;transform:rotate(-6deg)}
+.c2{width:40%;aspect-ratio:1;right:4%;top:8%;transform:rotate(5deg)}
+.c3{width:44%;aspect-ratio:1;left:26%;top:30%;z-index:2}
+.c4{width:36%;aspect-ratio:1;left:0;bottom:0;transform:rotate(4deg)}
+.c5{width:36%;aspect-ratio:1;right:0;bottom:2%;transform:rotate(-4deg)}
+.about-points{display:grid;gap:14px;margin-top:22px}
+.ap{display:flex;gap:14px;align-items:flex-start;background:#f4fbff;border:1.5px solid #d8eefb;border-radius:18px;padding:14px 18px}
+.ap>span{font-size:1.6rem;line-height:1.2}
+.ap p{margin:2px 0 0;color:var(--muted);font-size:.96rem}
+
+/* FAQ */
+.faq{background:#f3fbff}
+.faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.faq-side p{color:var(--muted)}
+.faq-pgs{display:flex;margin-top:18px}
+.faq-pgs img{width:84px;height:84px;border-radius:50%;border:4px solid #fff;box-shadow:0 8px 18px rgba(29,127,184,.18);margin-right:-14px}
+.faq-list{display:grid;gap:12px}
+.faq-item{background:#fff;border:1.5px solid #dceffb;border-radius:20px;box-shadow:0 6px 18px rgba(29,127,184,.06);overflow:hidden}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;font-family:var(--head);font-weight:600;font-size:1.12rem;color:var(--navy)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-ico{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ice);position:relative}
+.faq-ico::before,.faq-ico::after{content:"";position:absolute;left:50%;top:50%;background:var(--blue-d);border-radius:2px;transform:translate(-50%,-50%)}
+.faq-ico::before{width:14px;height:3px}
+.faq-ico::after{width:3px;height:14px;transition:transform .2s}
+.faq-item[open] .faq-ico::after{transform:translate(-50%,-50%) scaleY(0)}
+.faq-a{padding:0 22px 18px}
+.faq-a p{margin:0;color:var(--muted)}
+.pill-inline{font-weight:800;color:var(--blue-d)}
+
+/* Footer penguins */
+.footer-pgs{background:var(--navy);padding-top:0;overflow:hidden;margin-bottom:-1px}
+.footer-pgs{background:linear-gradient(180deg,#fff 45%,var(--navy) 45%)}
+.partners + * {}
+.footer-pgs-in{display:flex;justify-content:center;align-items:flex-end;gap:10px;max-width:1160px;margin:0 auto;padding:30px 16px 0}
+.footer-pgs img{width:84px;height:84px;border-radius:26% 26% 0 0;border:4px solid #fff;border-bottom:0;box-shadow:0 -6px 16px rgba(29,127,184,.12);flex:none}
+.footer-pgs img:nth-child(even){height:72px;width:72px}
+.footer{padding-top:40px}
+
+@media (max-width:960px){
+  .wall{grid-template-columns:repeat(4,1fr)}
+  .faq-layout{grid-template-columns:1fr;gap:28px}
+  .huddle-hero{min-height:440px}
+  .airdrop-group{height:260px}
+}
+@media (max-width:600px){
+  .wall{grid-template-columns:repeat(3,1fr);gap:10px}
+  .wall-card{border-radius:16px;border-width:3px}
+  .huddle-hero{min-height:400px}
+  .huddle-hero .hero-mascot{width:min(230px,60%)}
+  .hh{border-width:3px}
+  .hh3{left:0}.hh4{right:0}
+  .mq-item{width:96px;height:96px;border-radius:22px}
+  .mq-track{gap:12px}
+  .collage{min-height:380px}
+  .footer-pgs img{width:56px;height:56px}
+  .footer-pgs img:nth-child(even){width:48px;height:48px}
+  .footer-pgs img:nth-child(n+9){display:none}
+  .footer-pgs-in{gap:6px;padding-top:20px}
+  .step-pg{width:76px;height:76px}
+  .faq-pgs img{width:70px;height:70px}
+}
+
+/* ===== v2 animations: waddling penguins ===== */
+.faq-q{flex:1}
+/* hero float cards moved so they don't cover the surrounding penguins */
+.huddle-hero .float-card{z-index:6;white-space:nowrap}
+.huddle-hero .fc1{top:-3%;left:auto;right:-4%}
+.huddle-hero .fc2{bottom:-3%;right:auto;left:-4%}
+
+/* hero huddle: gentle waddle (rock side to side + bob) with offsets */
+.hh{transform-origin:50% 92%}
+.hh.float-slow{animation:waddle 3.2s ease-in-out infinite}
+.hh1{animation-delay:0s!important}
+.hh2{animation-delay:-.6s!important}
+.hh3{animation-delay:-1.2s!important}
+.hh4{animation-delay:-1.8s!important}
+.hh5{animation-delay:-2.4s!important}
+.hh6{animation-delay:-.3s!important}
+@keyframes waddle{
+  0%,100%{rotate:-5deg;translate:0 0}
+  25%{rotate:0deg;translate:0 -7px}
+  50%{rotate:5deg;translate:0 0}
+  75%{rotate:0deg;translate:0 -7px}
+}
+.hh:hover{animation-play-state:paused}
+.hh img{transition:scale .25s}
+.hh:hover img{scale:1.08}
+
+/* other penguin groups bob gently */
+.side-pg,.donut-pg,.ag{transform-origin:50% 92%}
+.side-pg.float-slow,.donut-pg.float-slow{animation:waddle 3.6s ease-in-out infinite}
+.sp2,.dp2{animation-delay:-1.8s!important}
+.sp3{animation-delay:-.9s!important}
+.ag{animation:waddle 3.4s ease-in-out infinite}
+.ag2{animation-delay:-.7s}.ag3{animation-delay:-1.4s}.ag4{animation-delay:-2.1s}.ag5{animation-delay:-2.8s}
+.col-pg{transition:transform .3s}
+
+/* hover reactions */
+.mq-item{transition:transform .25s}
+.mq-item:hover{transform:translateY(-10px) rotate(0) scale(1.08)!important}
+.wall-card:hover{animation:hop .5s ease}
+@keyframes hop{0%{translate:0 0}40%{translate:0 -14px}70%{translate:0 3px}100%{translate:0 0}}
+.comm-pg,.step-pg,.faq-pgs img{transition:transform .3s}
+.comm-card:hover .comm-pg,.step:hover .step-pg{transform:rotate(-8deg) translateY(-4px)}
+
+/* parade: penguins waddling across between hero and gallery */
+.parade{position:relative;height:120px;background:#fff;overflow:hidden}
+.parade-ground{position:absolute;left:0;right:0;bottom:14px;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,#cfeaf9 10%,#cfeaf9 90%,transparent)}
+.parade-track{position:absolute;left:0;bottom:16px;display:flex;align-items:flex-end;gap:54px;width:max-content;animation:paradeX 42s linear infinite}
+@keyframes paradeX{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 27px))}}
+.walker{display:block;width:78px;height:78px;border-radius:26%;overflow:hidden;border:3px solid #fff;box-shadow:0 6px 14px rgba(29,127,184,.2);transform-origin:50% 100%;animation:walk .62s ease-in-out infinite}
+.walker.w1{animation-delay:-.15s}.walker.w2{animation-delay:-.31s}.walker.w3{animation-delay:-.46s}
+@keyframes walk{
+  0%,100%{rotate:-7deg;translate:0 0}
+  50%{rotate:7deg;translate:0 -6px}
+}
+
+@media (max-width:600px){
+  .huddle-hero .fc1{top:0;right:0}
+  .huddle-hero .fc2{bottom:0;left:0}
+  .parade{height:96px}
+  .walker{width:58px;height:58px;border-radius:24%}
+  .parade-track{gap:34px}
+  @keyframes paradeX{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 17px))}}
+}
+@media (prefers-reduced-motion:reduce){
+  .hh,.side-pg,.donut-pg,.ag,.walker,.parade-track,.mq-track{animation:none!important}
+  .wall-card:hover{animation:none}
+}
+.hero{padding-bottom:70px}
+.hero-badges{position:relative;display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:46px}
+.badge-card{background:#fff;border-radius:18px;padding:10px 18px;font-weight:800;color:var(--navy);box-shadow:var(--shadow);display:flex;gap:8px;align-items:center;font-size:.98rem}
+@media (max-width:600px){.hero{padding-bottom:56px}.hero-badges{margin-top:30px;gap:10px}.badge-card{font-size:.86rem;padding:8px 14px}}
