@@ -61,7 +61,7 @@
           <div class="wallet-state" data-w-state="idle">
             <p>Connect your Ethereum wallet to see your address and your <span data-cfg="ticker">[$TICKER]</span> balance.</p>
             <button class="btn btn-primary wallet-connect" id="walletConnect" type="button">Connect wallet</button>
-            <p class="wallet-note">Connecting only shares your wallet address. This site never asks you to sign, approve or send a transaction.</p>
+            <p class="wallet-note">Connecting only shares your wallet address. Claiming asks your wallet to confirm a 0.88 ETH transaction to the claim contract.</p>
           </div>
 
           <div class="wallet-state" data-w-state="connecting" hidden>
@@ -117,16 +117,10 @@
         <div class="claim-fact"><span class="wallet-k">Limit</span><strong>One claim per address</strong></div>
       </div>
       <div class="claim-ca">
-        <span class="ca-label">Claim contract</span>
-        <code class="ca-value" id="claimAddr">0xc56a0d1bD9fE35F2b395D6c9f2DE440d56c92D38</code>
-        <button class="ca-copy" id="claimCopy" type="button">Copy</button>
-      </div>
-      <div class="claim-ca">
         <span class="ca-label"><span data-cfg="ticker">[$TICKER]</span> token contract</span>
         <code class="ca-value" data-cfg="contractAddress">[CONTRACT ADDRESS]</code>
         <button class="ca-copy" data-copy-ca type="button">Copy</button>
       </div>
-      <p class="claim-pool muted"><span>In the claim contract:</span> <strong id="claimPool">—</strong> <span data-cfg="ticker">[$TICKER]</span></p>
     </div>
 
     <div class="claim-card" id="claimCard">

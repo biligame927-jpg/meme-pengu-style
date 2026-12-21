@@ -79,7 +79,7 @@
   var alloc = Array.isArray(C.tokenomics) ? C.tokenomics : [];
   var list = document.getElementById("allocList");
   var hasPct = alloc.length && alloc.every(function (a) { return typeof a.pct === "number"; });
-  alloc.forEach(function (a, i) {
+  (list ? alloc : []).forEach(function (a, i) {
     var li = document.createElement("li");
     li.innerHTML = '<span class="nm"><span class="sw"></span><span></span></span><span class="pc"></span>';
     li.querySelector(".sw").style.background = colors[i % colors.length];
@@ -88,7 +88,7 @@
     list.appendChild(li);
   });
   var donut = document.getElementById("donut");
-  if (alloc.length) {
+  if (alloc.length && donut) {
     var stops = [], acc = 0;
     alloc.forEach(function (a, i) {
       var share = hasPct ? a.pct : 100 / alloc.length;

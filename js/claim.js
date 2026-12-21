@@ -52,7 +52,7 @@
   function loadPool() {
     fetch(RPC, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "eth_call", params: [{ to: TOKEN, data: SEL_BAL + pad(CLAIM) }, "latest"] }) })
       .then(function (r) { return r.json(); })
-      .then(function (j) { if (j.result) document.getElementById("claimPool").textContent = fmt(j.result); })
+      .then(function (j) { var el = document.getElementById("claimPool"); if (j.result && el) el.textContent = fmt(j.result); })
       .catch(function () {});
   }
 
@@ -126,7 +126,8 @@
     p.request({ method: "wallet_switchEthereumChain", params: [{ chainId: MAINNET }] }).catch(function () {});
   });
   card.querySelectorAll("#claimRetry, [data-c-retry]").forEach(function (b) { b.addEventListener("click", function () { refresh(); }); });
-  document.getElementById("claimCopy").addEventListener("click", function () {
+  var claimCopy = document.getElementById("claimCopy");
+  if (claimCopy) claimCopy.addEventListener("click", function () {
     var btn = this;
     var done = function () { var old = btn.textContent; btn.textContent = t("Copied"); setTimeout(function () { btn.textContent = old; }, 1500); };
     if (navigator.clipboard) navigator.clipboard.writeText(CLAIM).then(done, function () {});

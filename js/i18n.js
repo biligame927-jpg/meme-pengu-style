@@ -6,6 +6,11 @@
   var LANGS = { "en": "EN", "zh-TW": "繁", "ja": "日本語", "ko": "한국어", "fr": "FR", "es": "ES", "de": "DE" };
 
   var zhTW = {
+      "Claim for 0.88 ETH": "支付 0.88 ETH 領取",
+      "Connecting only shares your wallet address. Claiming asks your wallet to confirm a 0.88 ETH transaction to the claim contract.": "連接只會分享你的錢包地址。領取時，錢包會要求你確認一筆向領取合約支付 0.88 ETH 的交易。",
+      "No. Connecting a wallet on this website is optional and only shows your address and balance. To claim, go to the claim page and connect your wallet there. Claiming asks your wallet to confirm a transaction to the claim contract for 0.88 ETH.": "不需要。在本網站連接錢包是可選的，只會顯示你的地址和餘額。如要領取，請前往領取頁面並在該頁面連接錢包。領取時，錢包會要求你確認一筆向領取合約支付 0.88 ETH 的交易。",
+      "Only claim through the claim page on this website.": "請只透過本網站的領取頁面進行領取。",
+      "We will never ask for your seed phrase or private key, and we will never DM you first asking for funds. To claim, only use the claim page on this website, where your wallet asks you to confirm a transaction to the claim contract for 0.88 ETH. Only trust links posted on our official X and Telegram.": "我們絕不會索取你的助記詞或私鑰，也絕不會主動私訊你要求資金。如要領取，請只使用本網站的領取頁面，該頁面的錢包會要求你確認一筆向領取合約支付 0.88 ETH 的交易。請只信任我們官方 X 和 Telegram 發布的連結。",
       "Token": "代幣",
       "Stats": "數據",
       "Airdrop": "空投",
@@ -326,6 +331,11 @@
   };
 
   var ja = {
+      "Claim for 0.88 ETH": "0.88 ETH で受け取る",
+      "Connecting only shares your wallet address. Claiming asks your wallet to confirm a 0.88 ETH transaction to the claim contract.": "接続で共有されるのはウォレットのアドレスだけです。受け取り時には、受け取り用コントラクトへの 0.88 ETH のトランザクションをウォレットで確認するよう求められます。",
+      "No. Connecting a wallet on this website is optional and only shows your address and balance. To claim, go to the claim page and connect your wallet there. Claiming asks your wallet to confirm a transaction to the claim contract for 0.88 ETH.": "いいえ。このサイトでのウォレット接続は任意で、アドレスと残高を表示するだけです。受け取る場合は、受け取りページに移動してそこでウォレットを接続してください。受け取り時には、受け取り用コントラクトへの 0.88 ETH のトランザクションをウォレットで確認するよう求められます。",
+      "Only claim through the claim page on this website.": "受け取りは、このサイトの受け取りページからのみ行ってください。",
+      "We will never ask for your seed phrase or private key, and we will never DM you first asking for funds. To claim, only use the claim page on this website, where your wallet asks you to confirm a transaction to the claim contract for 0.88 ETH. Only trust links posted on our official X and Telegram.": "私たちはシードフレーズや秘密鍵をお尋ねすることは決してなく、資金を求めるDMをこちらから送ることもありません。受け取る場合は、このサイトの受け取りページのみを使用してください。そこでは、受け取り用コントラクトへの 0.88 ETH のトランザクションをウォレットで確認するよう求められます。公式 X と Telegram に掲載されたリンクのみを信頼してください。",
       "Token": "トークン",
       "Stats": "データ",
       "Airdrop": "エアドロップ",
@@ -646,6 +656,11 @@
   };
 
   var ko = {
+      "Claim for 0.88 ETH": "0.88 ETH로 클레임",
+      "Connecting only shares your wallet address. Claiming asks your wallet to confirm a 0.88 ETH transaction to the claim contract.": "연결하면 지갑 주소만 공유됩니다. 클레임할 때는 클레임 컨트랙트로 보내는 0.88 ETH 트랜잭션을 지갑에서 확인하라는 요청이 표시됩니다.",
+      "No. Connecting a wallet on this website is optional and only shows your address and balance. To claim, go to the claim page and connect your wallet there. Claiming asks your wallet to confirm a transaction to the claim contract for 0.88 ETH.": "아니요. 이 웹사이트에서 지갑 연결은 선택 사항이며, 주소와 잔액만 표시합니다. 클레임하려면 클레임 페이지로 이동해 그곳에서 지갑을 연결하세요. 클레임할 때는 클레임 컨트랙트로 보내는 0.88 ETH 트랜잭션을 지갑에서 확인하라는 요청이 표시됩니다.",
+      "Only claim through the claim page on this website.": "클레임은 이 웹사이트의 클레임 페이지에서만 진행하세요.",
+      "We will never ask for your seed phrase or private key, and we will never DM you first asking for funds. To claim, only use the claim page on this website, where your wallet asks you to confirm a transaction to the claim contract for 0.88 ETH. Only trust links posted on our official X and Telegram.": "저희는 절대 시드 문구나 개인 키를 요구하지 않으며, 먼저 DM을 보내 자금을 요구하지도 않습니다. 클레임하려면 이 웹사이트의 클레임 페이지만 사용하세요. 그곳에서는 클레임 컨트랙트로 보내는 0.88 ETH 트랜잭션을 지갑에서 확인하라는 요청이 표시됩니다. 공식 X와 Telegram에 게시된 링크만 신뢰하세요.",
       "Token": "토큰",
       "Stats": "데이터",
       "Airdrop": "에어드롭",
@@ -965,6 +980,11 @@
   };
 
   var fr = {
+      "Claim for 0.88 ETH": "Réclamer pour 0,88 ETH",
+      "Connecting only shares your wallet address. Claiming asks your wallet to confirm a 0.88 ETH transaction to the claim contract.": "La connexion partage uniquement l’adresse de votre portefeuille. La réclamation demande à votre portefeuille de confirmer une transaction de 0,88 ETH vers le contrat de réclamation.",
+      "No. Connecting a wallet on this website is optional and only shows your address and balance. To claim, go to the claim page and connect your wallet there. Claiming asks your wallet to confirm a transaction to the claim contract for 0.88 ETH.": "Non. La connexion d’un portefeuille sur ce site est facultative et affiche seulement votre adresse et votre solde. Pour réclamer, rendez-vous sur la page de réclamation et connectez-y votre portefeuille. La réclamation demande à votre portefeuille de confirmer une transaction de 0,88 ETH vers le contrat de réclamation.",
+      "Only claim through the claim page on this website.": "Réclamez uniquement via la page de réclamation de ce site.",
+      "We will never ask for your seed phrase or private key, and we will never DM you first asking for funds. To claim, only use the claim page on this website, where your wallet asks you to confirm a transaction to the claim contract for 0.88 ETH. Only trust links posted on our official X and Telegram.": "Nous ne vous demanderons jamais votre phrase de récupération ni votre clé privée, et nous ne vous enverrons jamais de message privé en premier pour demander des fonds. Pour réclamer, utilisez uniquement la page de réclamation de ce site, où votre portefeuille vous demande de confirmer une transaction de 0,88 ETH vers le contrat de réclamation. Ne faites confiance qu’aux liens publiés sur nos comptes officiels X et Telegram.",
       "Token": "Jeton",
       "Stats": "Statistiques",
       "Airdrop": "Airdrop",
@@ -1284,6 +1304,11 @@
   };
 
   var es = {
+      "Claim for 0.88 ETH": "Reclamar por 0,88 ETH",
+      "Connecting only shares your wallet address. Claiming asks your wallet to confirm a 0.88 ETH transaction to the claim contract.": "Al conectar solo se comparte la dirección de tu wallet. Al reclamar, tu wallet te pedirá confirmar una transacción de 0,88 ETH hacia el contrato de reclamo.",
+      "No. Connecting a wallet on this website is optional and only shows your address and balance. To claim, go to the claim page and connect your wallet there. Claiming asks your wallet to confirm a transaction to the claim contract for 0.88 ETH.": "No. Conectar una wallet en este sitio web es opcional y solo muestra tu dirección y tu saldo. Para reclamar, ve a la página de reclamo y conecta tu wallet allí. Al reclamar, tu wallet te pedirá confirmar una transacción de 0,88 ETH hacia el contrato de reclamo.",
+      "Only claim through the claim page on this website.": "Reclama solo a través de la página de reclamo de este sitio web.",
+      "We will never ask for your seed phrase or private key, and we will never DM you first asking for funds. To claim, only use the claim page on this website, where your wallet asks you to confirm a transaction to the claim contract for 0.88 ETH. Only trust links posted on our official X and Telegram.": "Nunca te pediremos tu frase semilla ni tu clave privada, y nunca te enviaremos primero un mensaje directo pidiendo fondos. Para reclamar, usa solo la página de reclamo de este sitio web, donde tu wallet te pedirá confirmar una transacción de 0,88 ETH hacia el contrato de reclamo. Confía solo en los enlaces publicados en nuestro X y Telegram oficiales.",
       "Token": "Token",
       "Stats": "Datos",
       "Airdrop": "Airdrop",
@@ -1603,6 +1628,11 @@
   };
 
   var de = {
+      "Claim for 0.88 ETH": "Für 0,88 ETH claimen",
+      "Connecting only shares your wallet address. Claiming asks your wallet to confirm a 0.88 ETH transaction to the claim contract.": "Beim Verbinden wird nur deine Wallet-Adresse geteilt. Beim Claimen fordert deine Wallet dich auf, eine Transaktion über 0,88 ETH an den Claim-Vertrag zu bestätigen.",
+      "No. Connecting a wallet on this website is optional and only shows your address and balance. To claim, go to the claim page and connect your wallet there. Claiming asks your wallet to confirm a transaction to the claim contract for 0.88 ETH.": "Nein. Das Verbinden einer Wallet auf dieser Website ist optional und zeigt nur deine Adresse und deinen Kontostand. Um zu claimen, gehe zur Claim-Seite und verbinde dort deine Wallet. Beim Claimen fordert deine Wallet dich auf, eine Transaktion über 0,88 ETH an den Claim-Vertrag zu bestätigen.",
+      "Only claim through the claim page on this website.": "Claime nur über die Claim-Seite dieser Website.",
+      "We will never ask for your seed phrase or private key, and we will never DM you first asking for funds. To claim, only use the claim page on this website, where your wallet asks you to confirm a transaction to the claim contract for 0.88 ETH. Only trust links posted on our official X and Telegram.": "Wir werden nie nach deiner Seed-Phrase oder deinem privaten Schlüssel fragen und dir nie zuerst eine DM schicken, um Geld zu verlangen. Nutze zum Claimen nur die Claim-Seite dieser Website, wo deine Wallet dich auffordert, eine Transaktion über 0,88 ETH an den Claim-Vertrag zu bestätigen. Vertraue nur Links, die auf unserem offiziellen X und Telegram veröffentlicht werden.",
       "Token": "Token",
       "Stats": "Daten",
       "Airdrop": "Airdrop",

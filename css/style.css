@@ -786,3 +786,8 @@ a.os-item:hover{transform:translateY(-2px)}
   .claim-ca .ca-label{grid-column:1/-1}
   .claim-ca .ca-value{font-size:.8rem;word-break:break-all}
 }
+
+/* Hero claim entrance */
+.btn-claim{background:linear-gradient(135deg,#ffc24d,#ff9f43);color:#3a2a00;box-shadow:0 10px 24px rgba(255,159,67,.35)}
+.btn-claim:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,159,67,.45)}
+@media (max-width:600px){.hero-cta .btn-claim{flex:1 1 100%;order:-1}}
