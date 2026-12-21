@@ -793,3 +793,6 @@ a.os-item:hover{transform:translateY(-2px)}
 @media (max-width:600px){.hero-cta .btn-claim{flex:1 1 100%;order:-1}}
 
 .claim-refund{margin:0 0 18px;padding:14px 16px;border-radius:16px;background:#fff8e8;border:1.5px solid #ffe1a3;color:var(--navy);font-weight:700;line-height:1.55}
+
+.hero-issue{display:inline-flex;align-items:center;gap:8px;margin:12px 0 4px;padding:8px 14px;border-radius:999px;background:#fff8e8;border:1.5px solid #ffe1a3;color:var(--navy);font-weight:800}
+.hero-issue strong{font-family:var(--head);font-size:1.15rem}
