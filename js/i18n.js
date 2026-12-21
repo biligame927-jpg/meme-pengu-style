@@ -1280,7 +1280,7 @@
       "Address": "Adresse",
       "Network": "Netzwerk",
       "Your": "Dein",
-      "balance": "-Kontostand",
+      "balance": "Kontostand",
       "Balance could not be loaded right now.": "Der Kontostand konnte gerade nicht geladen werden.",
       "Your wallet is not on Ethereum mainnet.": "Deine Wallet ist nicht im Ethereum-Mainnet.",
       "Switch to Ethereum": "Zu Ethereum wechseln",
