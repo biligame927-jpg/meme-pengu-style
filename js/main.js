@@ -129,5 +129,29 @@
     targets.forEach(function (t) { t.classList.add("reveal"); io.observe(t); });
   }
 
+  // Live X follower count for the bound account
+  function xHandle() {
+    var url = C.xUrl || "";
+    var m = url.match(/(?:x|twitter)\.com\/([A-Za-z0-9_]{1,15})/i);
+    return m ? m[1] : "";
+  }
+  function showFollowers(n) {
+    var el = document.querySelector('[data-stat="influence.xFollowers"]');
+    if (!el || typeof n !== "number" || !isFinite(n)) return;
+    el.textContent = Math.round(n).toLocaleString("en-US");
+  }
+  function refreshFollowers() {
+    var handle = xHandle();
+    if (!handle) return;
+    fetch("https://api.vxtwitter.com/" + encodeURIComponent(handle), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("bad status"); return r.json(); })
+      .then(function (d) {
+        if (d && typeof d.followers_count === "number") showFollowers(d.followers_count);
+      })
+      .catch(function () {});
+  }
+  refreshFollowers();
+  setInterval(refreshFollowers, 60000);
+
   document.getElementById("year").textContent = new Date().getFullYear();
 })();

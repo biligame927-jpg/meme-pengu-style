@@ -36,10 +36,10 @@ window.SITE_CONFIG = {
 
   // Tokenomics: placeholders. Replace labels and percentages when decided.
   tokenomics: [
-    { label: "Community & Airdrop", pct: null },
-    { label: "Liquidity", pct: null },
-    { label: "Ecosystem & Marketing", pct: null },
-    { label: "Team (locked)", pct: null }
+    { label: "Community & Airdrop", pct: 50 },
+    { label: "Liquidity", pct: 20 },
+    { label: "Ecosystem & Marketing", pct: 20 },
+    { label: "Team", pct: 10 }
   ],
 
   airdrop: {
