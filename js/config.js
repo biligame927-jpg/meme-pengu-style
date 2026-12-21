@@ -10,17 +10,17 @@ window.SITE_CONFIG = {
   // Optional separate small logo for the nav bar and browser tab icon. Empty = use mascotImage.
   logoImage: "",
 
-  coinName: "[COIN NAME]",
-  ticker: "[$TICKER]",          // include the $ if you want it shown
-  chain: "[CHAIN]",             // e.g. "Solana"
-  contractAddress: "[CONTRACT ADDRESS]",
+  coinName: "Pengu",
+  ticker: "$PENGU",          // include the $ if you want it shown
+  chain: "Ethereum",             // e.g. "Solana"
+  contractAddress: "0xE53A9fD34fFa1E2e67959353d21596DB9736a37c",
   buyUrl: "",                   // link to DEX / exchange; empty = scrolls to "How to buy"
   xUrl: "https://x.com/pudgypenguins",   // https://x.com/...
   telegramUrl: "",              // https://t.me/...
 
   // Stats: leave null to show "TBA". If you put sample/demo numbers, keep statsAreSample = true
   // so the site labels them as sample data.
-  statsAreSample: true,
+  statsAreSample: false,
   influence: {
     xFollowers: null,
     communityMembers: null,
@@ -30,7 +30,7 @@ window.SITE_CONFIG = {
     holders: null,
     burned: null,
     burnedPct: null,
-    totalSupply: null,
+    totalSupply: 1000000000,
     holderTrend: null           // e.g. [120, 200, 340, ...] once real data exists
   },
 
