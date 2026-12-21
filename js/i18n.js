@@ -1174,7 +1174,7 @@
       "Download a wallet that supports": "Lade eine Wallet herunter, die",
       "and keep your recovery phrase private. We will never ask for it.": "unterstützt, und halte deine Wiederherstellungsphrase geheim. Wir werden nie danach fragen.",
       "Get": "",
-      "native coin": "-Coin holen",
+      "native coin": "Coin holen",
       "Buy the native coin of": "Kaufe den nativen Coin von",
       "on an exchange and send it to your wallet. Keep a little extra for network fees.": "auf einer Börse und sende ihn an deine Wallet. Behalte etwas extra für Netzwerkgebühren.",
       "Wait for trading to open": "Auf die Öffnung des Tradings warten",
