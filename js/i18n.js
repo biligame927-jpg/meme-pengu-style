@@ -339,6 +339,7 @@
       "Pudgy Penguins": "胖企鹅",
       "Lil Pudgys": "小企鹅",
       "New Penguins": "新企鹅",
+      "Pudgy Penguins, Lil Pudgys, New Penguins": "胖企鹅、小企鹅、新企鹅",
   };
 
   var ja = {
@@ -2049,7 +2050,7 @@
     var name = C.coinName || "Pengu", tick = C.ticker || "$PENGU";
     document.title = dict ? dict.__title : name + " (" + tick + ") | Community-led meme coin";
     var md = document.querySelector('meta[name="description"]');
-    if (md) md.setAttribute("content", dict ? dict.__desc : name + " (" + tick + ") — a community-led meme coin with a community airdrop for 胖企鹅、小企鹅 and 新企鹅 holders.");
+    if (md) md.setAttribute("content", dict ? dict.__desc : name + " (" + tick + ") — a community-led meme coin with a community airdrop for Pudgy Penguins, Lil Pudgys and New Penguins holders.");
     var cur = document.getElementById("langCur");
     if (cur) cur.textContent = LANGS[current];
     var btn = document.getElementById("langBtn");
