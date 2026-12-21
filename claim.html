@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-cfg-title>Claim | [COIN NAME]</title>
+<meta name="description" content="[COIN NAME] ([$TICKER]) — a community-led meme coin with a community airdrop for 胖企鹅、小企鹅 and 新企鹅 holders." />
+<meta property="og:title" content="[COIN NAME] | Community-led meme coin" />
+<meta property="og:description" content="A community-led meme coin with a community airdrop for 胖企鹅、小企鹅 and 新企鹅 holders." />
+<link rel="icon" data-favicon href="assets/pengu-mascot.png" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="claim-body">
+
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html" aria-label="Home">
+      <img data-mascot src="assets/pengu-mascot.png" alt="" class="brand-logo" />
+      <span class="brand-name" data-cfg="coinName">[COIN NAME]</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="index.html#token">Token</a>
+      <a href="index.html#stats">Stats</a>
+      <a href="index.html#offline">Offline</a>
+      <a href="index.html#airdrop">Airdrop</a>
+      <a href="index.html#huddle">Huddle</a>
+      <a href="index.html#community">Community</a>
+      <a href="index.html#how-to-buy">Trading</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="claim.html">Claim</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-switch" id="langSwitch">
+        <button class="lang-btn" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language"><span aria-hidden="true">🌐</span><span id="langCur">EN</span><span class="lang-caret" aria-hidden="true">▾</span></button>
+        <ul class="lang-menu" id="langMenu" role="listbox" aria-label="Language" hidden>
+          <li role="option" data-lang="en" tabindex="0">English</li>
+          <li role="option" data-lang="zh-TW" tabindex="0">繁體中文</li>
+          <li role="option" data-lang="ja" tabindex="0">日本語</li>
+          <li role="option" data-lang="ko" tabindex="0">한국어</li>
+          <li role="option" data-lang="fr" tabindex="0">Français</li>
+          <li role="option" data-lang="es" tabindex="0">Español</li>
+          <li role="option" data-lang="de" tabindex="0">Deutsch</li>
+        </ul>
+      </div>
+      <div class="wallet-wrap" id="walletWrap">
+        <button class="wallet-btn" id="walletBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="walletPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H18a1 1 0 0 1 0 2H5.5a.5.5 0 0 0 0 1H19a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7.5zm13.5 5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
+          <span class="wallet-btn-label" data-w-label>Connect wallet</span>
+          <span class="wallet-dot" data-w-dot hidden></span>
+        </button>
+        <div class="wallet-panel" id="walletPanel" role="dialog" aria-label="Wallet" hidden>
+          <div class="wallet-panel-head">
+            <img data-mascot src="assets/pengu-mascot.png" alt="" />
+            <strong>Wallet</strong>
+            <button class="wallet-close" id="walletClose" type="button" aria-label="Close">×</button>
+          </div>
+
+          <div class="wallet-state" data-w-state="idle">
+            <p>Connect your Ethereum wallet to see your address and your <span data-cfg="ticker">[$TICKER]</span> balance.</p>
+            <button class="btn btn-primary wallet-connect" id="walletConnect" type="button">Connect wallet</button>
+            <p class="wallet-note">Connecting only shares your wallet address. This site never asks you to sign, approve or send a transaction.</p>
+          </div>
+
+          <div class="wallet-state" data-w-state="connecting" hidden>
+            <p>Waiting for your wallet… Please confirm the connection in your wallet.</p>
+          </div>
+
+          <div class="wallet-state" data-w-state="connected" hidden>
+            <div class="wallet-row"><span class="wallet-k">Address</span><code class="wallet-addr" data-w-addr></code></div>
+            <div class="wallet-row"><span class="wallet-k">Network</span><span class="wallet-net" data-w-net></span></div>
+            <div class="wallet-balance">
+              <span class="wallet-k">Your <span data-cfg="ticker">[$TICKER]</span> balance</span>
+              <strong data-w-balance>—</strong>
+            </div>
+            <p class="wallet-note" data-w-bal-note hidden>Balance could not be loaded right now.</p>
+            <div class="wallet-wrong" data-w-wrong hidden>
+              <p>Your wallet is not on Ethereum mainnet.</p>
+              <button class="btn btn-primary wallet-switch" id="walletSwitch" type="button">Switch to Ethereum</button>
+            </div>
+            <button class="btn btn-ghost wallet-disconnect" id="walletDisconnect" type="button">Disconnect</button>
+          </div>
+
+          <div class="wallet-state" data-w-state="nowallet" hidden>
+            <p><strong>No Ethereum wallet found in this browser.</strong></p>
+            <p>Install a wallet extension such as MetaMask on desktop. On mobile, open this site inside a wallet app's built-in browser (for example MetaMask, OKX Wallet or TokenPocket).</p>
+          </div>
+
+          <div class="wallet-state" data-w-state="rejected" hidden>
+            <p>The connection request was cancelled in the wallet.</p>
+            <button class="btn btn-primary wallet-connect" data-w-retry type="button">Connect wallet</button>
+          </div>
+        </div>
+      </div>
+      <a class="social-icon" data-social="x" href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.2 3.9H5.4L17.8 20z"/></svg></a>
+      <a class="social-icon" data-social="telegram" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.6c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9-8.1c.4-.3-.1-.5-.6-.2L6.3 13 1.5 11.5c-1-.3-1.1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg></a>
+      <a class="btn btn-primary btn-sm" href="claim.html" aria-current="page">Claim</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="section claim-page">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="container claim-grid">
+    <div class="claim-copy">
+      <span class="pill">❄️ Community-led meme coin · <span data-cfg="chain">[CHAIN]</span></span>
+      <h1>Claim <span class="grad"><span data-cfg="ticker">[$TICKER]</span></span></h1>
+      <p class="lead">Connect your Ethereum wallet to claim.</p>
+      <p class="lead claim-offer"><strong>10,000 <span data-cfg="ticker">[$TICKER]</span></strong> · <strong>0.88 ETH</strong></p>
+      <div class="claim-facts">
+        <div class="claim-fact"><span class="wallet-k">Price</span><strong>0.88 ETH</strong></div>
+        <div class="claim-fact"><span class="wallet-k">You receive</span><strong>10,000 <span data-cfg="ticker">[$TICKER]</span></strong></div>
+        <div class="claim-fact"><span class="wallet-k">Limit</span><strong>One claim per address</strong></div>
+      </div>
+      <div class="claim-ca">
+        <span class="ca-label">Claim contract</span>
+        <code class="ca-value" id="claimAddr">0xc56a0d1bD9fE35F2b395D6c9f2DE440d56c92D38</code>
+        <button class="ca-copy" id="claimCopy" type="button">Copy</button>
+      </div>
+      <div class="claim-ca">
+        <span class="ca-label"><span data-cfg="ticker">[$TICKER]</span> token contract</span>
+        <code class="ca-value" data-cfg="contractAddress">[CONTRACT ADDRESS]</code>
+        <button class="ca-copy" data-copy-ca type="button">Copy</button>
+      </div>
+      <p class="claim-pool muted"><span>In the claim contract:</span> <strong id="claimPool">—</strong> <span data-cfg="ticker">[$TICKER]</span></p>
+    </div>
+
+    <div class="claim-card" id="claimCard">
+      <div class="claim-art"><img data-mascot src="assets/pengu-mascot.png" alt="" /><img src="assets/penguins/p05.webp" alt="Chubby penguin" class="claim-side" /><img src="assets/penguins/p49.webp" alt="Chubby penguin" class="claim-side claim-side-r" /></div>
+      <div class="claim-state" data-c-state="idle">
+        <h2>Connect your wallet</h2>
+        <p>Connect an Ethereum wallet to claim.</p>
+        <button class="btn btn-primary claim-btn" id="claimConnect" type="button">Connect wallet</button>
+      </div>
+      <div class="claim-state" data-c-state="nowallet" hidden>
+        <h2>No Ethereum wallet found</h2>
+        <p>Install a wallet extension such as MetaMask on desktop. On mobile, open this site inside a wallet app's built-in browser (for example MetaMask, OKX Wallet or TokenPocket).</p>
+      </div>
+      <div class="claim-state" data-c-state="wrong" hidden>
+        <h2>Wrong network</h2>
+        <p>Your wallet is not on Ethereum mainnet.</p>
+        <button class="btn btn-primary claim-btn" id="claimSwitch" type="button">Switch to Ethereum</button>
+      </div>
+      <div class="claim-state" data-c-state="ready" hidden>
+        <h2>Ready to claim</h2>
+        <div class="claim-row"><span class="wallet-k">Connected wallet</span><code data-c-addr></code></div>
+        <div class="claim-row"><span class="wallet-k">Your <span data-cfg="ticker">[$TICKER]</span> balance</span><strong data-c-bal>—</strong></div>
+        <button class="btn btn-primary claim-btn" id="claimBtn" type="button">Claim 10,000 PENGU for 0.88 ETH</button>
+        <p class="wallet-note">Your wallet will ask you to confirm a transaction to the claim contract for exactly 0.88 ETH.</p>
+      </div>
+      <div class="claim-state" data-c-state="claimed" hidden>
+        <h2>Already claimed</h2>
+        <div class="claim-row"><span class="wallet-k">Connected wallet</span><code data-c-addr></code></div>
+        <p>This address has already claimed. Each address can claim once.</p>
+      </div>
+      <div class="claim-state" data-c-state="pending" hidden>
+        <h2>Transaction pending</h2>
+        <p>Waiting for your wallet and for the transaction to be confirmed on Ethereum…</p>
+        <p><a class="off-link" data-c-tx href="#" target="_blank" rel="noopener">View on Etherscan <span aria-hidden="true">↗</span></a></p>
+      </div>
+      <div class="claim-state" data-c-state="success" hidden>
+        <h2>Claim successful</h2>
+        <p>The transaction was confirmed. 10,000 <span data-cfg="ticker">[$TICKER]</span> were sent to your wallet.</p>
+        <div class="claim-row"><span class="wallet-k">Your <span data-cfg="ticker">[$TICKER]</span> balance</span><strong data-c-bal>—</strong></div>
+        <p><a class="off-link" data-c-tx href="#" target="_blank" rel="noopener">View on Etherscan <span aria-hidden="true">↗</span></a></p>
+      </div>
+      <div class="claim-state" data-c-state="failed" hidden>
+        <h2>Claim failed</h2>
+        <p data-c-fail>The transaction failed on Ethereum. No claim was made.</p>
+        <p data-c-txwrap hidden><a class="off-link" data-c-tx href="#" target="_blank" rel="noopener">View on Etherscan <span aria-hidden="true">↗</span></a></p>
+        <button class="btn btn-primary claim-btn" id="claimRetry" type="button">Try again</button>
+      </div>
+      <div class="claim-state" data-c-state="rejected" hidden>
+        <h2>Transaction cancelled</h2>
+        <p>The transaction was cancelled in the wallet. No claim was made.</p>
+        <button class="btn btn-primary claim-btn" data-c-retry type="button">Try again</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="footer-pgs" aria-hidden="true"><div class="footer-pgs-in"><img src="assets/penguins/p04.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/><img src="assets/penguins/p17.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/><img src="assets/penguins/p30.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/><img src="assets/penguins/p23.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/><img src="assets/penguins/p02.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/><img src="assets/penguins/p34.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/><img src="assets/penguins/p06.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/><img src="assets/penguins/p41.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/><img src="assets/penguins/p16.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/><img src="assets/penguins/p05.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/><img src="assets/penguins/p49.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/><img src="assets/penguins/p15.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/></div></div>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img data-mascot src="assets/pengu-mascot.png" alt="" />
+        <div>
+          <div class="brand-name" data-cfg="coinName">[COIN NAME]</div>
+          <div class="muted">Community-led meme coin · Community airdrop for penguin NFT holders</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html#token">Token</a><a href="index.html#stats">Stats</a><a href="index.html#airdrop">Airdrop</a><a href="index.html#huddle">Huddle</a><a href="index.html#offline">Offline</a><a href="index.html#community">Community</a><a href="index.html#how-to-buy">Trading</a><a href="index.html#faq">FAQ</a><a href="claim.html">Claim</a>
+      </div>
+      <div class="footer-social">
+        <a class="social-icon" data-social="x" href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.2 3.9H5.4L17.8 20z"/></svg></a>
+        <a class="social-icon" data-social="telegram" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.6c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9-8.1c.4-.3-.1-.5-.6-.2L6.3 13 1.5 11.5c-1-.3-1.1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-ca">
+      <span class="ca-label">Contract</span>
+      <code class="ca-value" data-cfg="contractAddress">[CONTRACT ADDRESS]</code>
+      <button class="ca-copy" data-copy-ca type="button">Copy</button>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> <span data-cfg="coinName">[COIN NAME]</span> community. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Copied!</div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/wallet.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/claim.js"></script>
+</body>
+</html>
