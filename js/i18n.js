@@ -330,6 +330,12 @@
       "Connect your Ethereum wallet to claim.": "連接你的以太坊錢包即可領取。",
       "Issue price": "發行價",
       "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "交易開放後，項目方會向支付了 0.88 ETH 的錢包退回 0.85 ETH。其餘 0.03 ETH 用於快照等一系列費用。",
+      "December 22, 2026": "2026年12月22日",
+      "📅 December 22, 2026": "📅 2026年12月22日",
+      "Eligibility is based on a snapshot of 胖企鹅、小企鹅 and 新企鹅 holders. The snapshot date is December 22, 2026.": "參與資格以胖企鹅、小企鹅和新企鹅持有者的快照為準。快照日期是 2026年12月22日。",
+      "Holdings of 胖企鹅、小企鹅 and 新企鹅 are recorded on December 22, 2026.": "將在 2026年12月22日記錄胖企鹅、小企鹅和新企鹅的持有情況。",
+      "The snapshot for holders of 胖企鹅、小企鹅 and 新企鹅 is on December 22, 2026.": "胖企鹅、小企鹅和新企鹅持有者的快照日期是 2026年12月22日。",
+      "The snapshot date is December 22, 2026. Distribution details will be announced on our official X and Telegram.": "快照日期是 2026年12月22日。發放詳情將在官方 X 和 Telegram 公布。",
   };
 
   var ja = {
@@ -657,6 +663,12 @@
       "Connect your Ethereum wallet to claim.": "イーサリアムウォレットを接続して受け取れます。",
       "Issue price": "発行価格",
       "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "取引開始後、プロジェクトは 0.88 ETH を支払ったウォレットに 0.85 ETH を返金します。残りの 0.03 ETH はスナップショットなどの費用に充てられます。",
+      "December 22, 2026": "2026年12月22日",
+      "📅 December 22, 2026": "📅 2026年12月22日",
+      "Eligibility is based on a snapshot of 胖企鹅、小企鹅 and 新企鹅 holders. The snapshot date is December 22, 2026.": "参加資格は、胖企鹅、小企鹅、新企鹅の保有者のスナップショットに基づきます。スナップショット日は2026年12月22日です。",
+      "Holdings of 胖企鹅、小企鹅 and 新企鹅 are recorded on December 22, 2026.": "胖企鹅、小企鹅、新企鹅の保有状況は2026年12月22日に記録されます。",
+      "The snapshot for holders of 胖企鹅、小企鹅 and 新企鹅 is on December 22, 2026.": "胖企鹅、小企鹅、新企鹅の保有者のスナップショットは2026年12月22日です。",
+      "The snapshot date is December 22, 2026. Distribution details will be announced on our official X and Telegram.": "スナップショット日は2026年12月22日です。配布の詳細は公式のXとTelegramで発表します。",
   };
 
   var ko = {
@@ -983,6 +995,12 @@
       "Connect your Ethereum wallet to claim.": "이더리움 지갑을 연결하여 클레임하세요.",
       "Issue price": "발행 가격",
       "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "거래가 시작되면 프로젝트는 0.88 ETH를 결제한 지갑에 0.85 ETH를 환불합니다. 나머지 0.03 ETH는 스냅샷 등 관련 비용으로 사용됩니다.",
+      "December 22, 2026": "2026년 12월 22일",
+      "📅 December 22, 2026": "📅 2026년 12월 22일",
+      "Eligibility is based on a snapshot of 胖企鹅、小企鹅 and 新企鹅 holders. The snapshot date is December 22, 2026.": "참여 자격은 胖企鹅, 小企鹅, 新企鹅 보유자의 스냅샷을 기준으로 합니다. 스냅샷 날짜는 2026년 12월 22일입니다.",
+      "Holdings of 胖企鹅、小企鹅 and 新企鹅 are recorded on December 22, 2026.": "胖企鹅, 小企鹅, 新企鹅 보유 현황은 2026년 12월 22일에 기록됩니다.",
+      "The snapshot for holders of 胖企鹅、小企鹅 and 新企鹅 is on December 22, 2026.": "胖企鹅, 小企鹅, 新企鹅 보유자의 스냅샷 날짜는 2026년 12월 22일입니다.",
+      "The snapshot date is December 22, 2026. Distribution details will be announced on our official X and Telegram.": "스냅샷 날짜는 2026년 12월 22일입니다. 배포 세부 사항은 공식 X와 Telegram에서 발표됩니다.",
   };
 
   var fr = {
@@ -1309,6 +1327,12 @@
       "Connect your Ethereum wallet to claim.": "Connectez votre portefeuille Ethereum pour réclamer.",
       "Issue price": "Prix d'émission",
       "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "Après l'ouverture du trading, le projet remboursera 0,85 ETH au portefeuille qui a payé 0,88 ETH. Les 0,03 ETH restants couvrent le snapshot et les frais associés.",
+      "December 22, 2026": "22 décembre 2026",
+      "📅 December 22, 2026": "📅 22 décembre 2026",
+      "Eligibility is based on a snapshot of 胖企鹅、小企鹅 and 新企鹅 holders. The snapshot date is December 22, 2026.": "L'éligibilité repose sur un snapshot des détenteurs de 胖企鹅, 小企鹅 et 新企鹅. La date du snapshot est le 22 décembre 2026.",
+      "Holdings of 胖企鹅、小企鹅 and 新企鹅 are recorded on December 22, 2026.": "Les avoirs de 胖企鹅, 小企鹅 et 新企鹅 sont enregistrés le 22 décembre 2026.",
+      "The snapshot for holders of 胖企鹅、小企鹅 and 新企鹅 is on December 22, 2026.": "Le snapshot des détenteurs de 胖企鹅, 小企鹅 et 新企鹅 a lieu le 22 décembre 2026.",
+      "The snapshot date is December 22, 2026. Distribution details will be announced on our official X and Telegram.": "La date du snapshot est le 22 décembre 2026. Les détails de la distribution seront annoncés sur nos comptes officiels X et Telegram.",
   };
 
   var es = {
@@ -1635,6 +1659,12 @@
       "Connect your Ethereum wallet to claim.": "Conecta tu billetera de Ethereum para reclamar.",
       "Issue price": "Precio de emisión",
       "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "Cuando se abra el trading, el proyecto reembolsará 0,85 ETH a la wallet que pagó 0,88 ETH. Los 0,03 ETH restantes son para el snapshot y los gastos relacionados.",
+      "December 22, 2026": "22 de diciembre de 2026",
+      "📅 December 22, 2026": "📅 22 de diciembre de 2026",
+      "Eligibility is based on a snapshot of 胖企鹅、小企鹅 and 新企鹅 holders. The snapshot date is December 22, 2026.": "La elegibilidad se basa en un snapshot de los holders de 胖企鹅, 小企鹅 y 新企鹅. La fecha del snapshot es el 22 de diciembre de 2026.",
+      "Holdings of 胖企鹅、小企鹅 and 新企鹅 are recorded on December 22, 2026.": "Las tenencias de 胖企鹅, 小企鹅 y 新企鹅 se registran el 22 de diciembre de 2026.",
+      "The snapshot for holders of 胖企鹅、小企鹅 and 新企鹅 is on December 22, 2026.": "El snapshot de los holders de 胖企鹅, 小企鹅 y 新企鹅 es el 22 de diciembre de 2026.",
+      "The snapshot date is December 22, 2026. Distribution details will be announced on our official X and Telegram.": "La fecha del snapshot es el 22 de diciembre de 2026. Los detalles de la distribución se anunciarán en nuestro X y Telegram oficiales.",
   };
 
   var de = {
@@ -1961,6 +1991,12 @@
       "Connect your Ethereum wallet to claim.": "Verbinde deine Ethereum-Wallet, um zu claimen.",
       "Issue price": "Ausgabepreis",
       "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "Nach dem Start des Tradings erstattet das Projekt 0,85 ETH an die Wallet, die 0,88 ETH bezahlt hat. Die restlichen 0,03 ETH sind für den Snapshot und zugehörige Gebühren.",
+      "December 22, 2026": "22. Dezember 2026",
+      "📅 December 22, 2026": "📅 22. Dezember 2026",
+      "Eligibility is based on a snapshot of 胖企鹅、小企鹅 and 新企鹅 holders. The snapshot date is December 22, 2026.": "Die Berechtigung basiert auf einem Snapshot der Holder von 胖企鹅, 小企鹅 und 新企鹅. Das Snapshot-Datum ist der 22. Dezember 2026.",
+      "Holdings of 胖企鹅、小企鹅 and 新企鹅 are recorded on December 22, 2026.": "Die Bestände von 胖企鹅, 小企鹅 und 新企鹅 werden am 22. Dezember 2026 erfasst.",
+      "The snapshot for holders of 胖企鹅、小企鹅 and 新企鹅 is on December 22, 2026.": "Der Snapshot für Holder von 胖企鹅, 小企鹅 und 新企鹅 ist am 22. Dezember 2026.",
+      "The snapshot date is December 22, 2026. Distribution details will be announced on our official X and Telegram.": "Das Snapshot-Datum ist der 22. Dezember 2026. Details zur Verteilung werden auf unserem offiziellen X und Telegram bekannt gegeben.",
   };
 
   var DICT = { "zh-TW": zhTW, "ja": ja, "ko": ko, "fr": fr, "es": es, "de": de };
