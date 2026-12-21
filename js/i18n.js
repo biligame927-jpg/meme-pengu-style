@@ -329,7 +329,7 @@
       "The claim could not be completed. No claim was made.": "無法完成領取，未完成領取。",
       "Connect your Ethereum wallet to claim.": "連接你的以太坊錢包即可領取。",
       "Issue price": "發行價",
-      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The difference is for the snapshot and related fees.": "交易開放後，項目方會向支付了 0.88 ETH 的錢包退回 0.85 ETH。差額用於快照等一系列費用。",
+      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "交易開放後，項目方會向支付了 0.88 ETH 的錢包退回 0.85 ETH。其餘 0.03 ETH 用於快照等一系列費用。",
   };
 
   var ja = {
@@ -656,7 +656,7 @@
       "The claim could not be completed. No claim was made.": "受け取りを完了できませんでした。受け取りは行われていません。",
       "Connect your Ethereum wallet to claim.": "イーサリアムウォレットを接続して受け取れます。",
       "Issue price": "発行価格",
-      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The difference is for the snapshot and related fees.": "取引開始後、プロジェクトは 0.88 ETH を支払ったウォレットに 0.85 ETH を返金します。差額はスナップショットなどの費用に充てられます。",
+      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "取引開始後、プロジェクトは 0.88 ETH を支払ったウォレットに 0.85 ETH を返金します。残りの 0.03 ETH はスナップショットなどの費用に充てられます。",
   };
 
   var ko = {
@@ -982,7 +982,7 @@
       "The claim could not be completed. No claim was made.": "클레임을 완료할 수 없습니다. 클레임되지 않았습니다.",
       "Connect your Ethereum wallet to claim.": "이더리움 지갑을 연결하여 클레임하세요.",
       "Issue price": "발행 가격",
-      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The difference is for the snapshot and related fees.": "거래가 시작되면 프로젝트는 0.88 ETH를 결제한 지갑에 0.85 ETH를 환불합니다. 차액은 스냅샷 등 관련 비용으로 사용됩니다.",
+      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "거래가 시작되면 프로젝트는 0.88 ETH를 결제한 지갑에 0.85 ETH를 환불합니다. 나머지 0.03 ETH는 스냅샷 등 관련 비용으로 사용됩니다.",
   };
 
   var fr = {
@@ -1308,7 +1308,7 @@
       "The claim could not be completed. No claim was made.": "La réclamation n’a pas pu être effectuée. Aucune réclamation n’a été effectuée.",
       "Connect your Ethereum wallet to claim.": "Connectez votre portefeuille Ethereum pour réclamer.",
       "Issue price": "Prix d'émission",
-      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The difference is for the snapshot and related fees.": "Après l'ouverture du trading, le projet remboursera 0,85 ETH au portefeuille qui a payé 0,88 ETH. La différence couvre le snapshot et les frais associés.",
+      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "Après l'ouverture du trading, le projet remboursera 0,85 ETH au portefeuille qui a payé 0,88 ETH. Les 0,03 ETH restants couvrent le snapshot et les frais associés.",
   };
 
   var es = {
@@ -1634,7 +1634,7 @@
       "The claim could not be completed. No claim was made.": "No se pudo completar el reclamo. No se realizó ningún reclamo.",
       "Connect your Ethereum wallet to claim.": "Conecta tu billetera de Ethereum para reclamar.",
       "Issue price": "Precio de emisión",
-      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The difference is for the snapshot and related fees.": "Cuando se abra el trading, el proyecto reembolsará 0,85 ETH a la wallet que pagó 0,88 ETH. La diferencia es para el snapshot y los gastos relacionados.",
+      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "Cuando se abra el trading, el proyecto reembolsará 0,85 ETH a la wallet que pagó 0,88 ETH. Los 0,03 ETH restantes son para el snapshot y los gastos relacionados.",
   };
 
   var de = {
@@ -1960,7 +1960,7 @@
       "The claim could not be completed. No claim was made.": "Der Claim konnte nicht abgeschlossen werden. Es wurde nichts geclaimt.",
       "Connect your Ethereum wallet to claim.": "Verbinde deine Ethereum-Wallet, um zu claimen.",
       "Issue price": "Ausgabepreis",
-      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The difference is for the snapshot and related fees.": "Nach dem Start des Tradings erstattet das Projekt 0,85 ETH an die Wallet, die 0,88 ETH bezahlt hat. Die Differenz ist für den Snapshot und zugehörige Gebühren.",
+      "After trading opens, the project will refund 0.85 ETH to the wallet that paid 0.88 ETH. The remaining 0.03 ETH is for the snapshot and related fees.": "Nach dem Start des Tradings erstattet das Projekt 0,85 ETH an die Wallet, die 0,88 ETH bezahlt hat. Die restlichen 0,03 ETH sind für den Snapshot und zugehörige Gebühren.",
   };
 
   var DICT = { "zh-TW": zhTW, "ja": ja, "ko": ko, "fr": fr, "es": es, "de": de };
