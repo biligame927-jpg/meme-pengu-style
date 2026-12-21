@@ -102,8 +102,8 @@
   function copyCA(btn) {
     var text = C.contractAddress || "";
     var done = function () {
-      var old = btn.textContent; btn.textContent = "Copied";
-      var t = document.getElementById("toast"); t.classList.add("show");
+      var old = btn.textContent; btn.textContent = window.PENGU_I18N ? window.PENGU_I18N.t("Copied") : "Copied";
+      var t = document.getElementById("toast"); t.textContent = window.PENGU_I18N ? window.PENGU_I18N.t("Copied!") : "Copied!"; t.classList.add("show");
       setTimeout(function () { btn.textContent = old; t.classList.remove("show"); }, 1600);
     };
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, done);

@@ -32,6 +32,14 @@
       <a href="#faq">FAQ</a>
     </nav>
     <div class="nav-actions">
+      <div class="lang-switch" id="langSwitch">
+        <button class="lang-btn" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language"><span aria-hidden="true">🌐</span><span id="langCur">EN</span><span class="lang-caret" aria-hidden="true">▾</span></button>
+        <ul class="lang-menu" id="langMenu" role="listbox" aria-label="Language" hidden>
+          <li role="option" data-lang="zh-CN" tabindex="0">简体中文</li>
+          <li role="option" data-lang="zh-TW" tabindex="0">繁體中文</li>
+          <li role="option" data-lang="en" tabindex="0">English</li>
+        </ul>
+      </div>
       <a class="social-icon" data-social="x" href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.2 3.9H5.4L17.8 20z"/></svg></a>
       <a class="social-icon" data-social="telegram" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.6c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9-8.1c.4-.3-.1-.5-.6-.2L6.3 13 1.5 11.5c-1-.3-1.1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg></a>
       <a class="btn btn-primary btn-sm" data-buy href="#how-to-buy">Trading not open yet</a>
@@ -68,7 +76,7 @@
       <div class="hh hh4 float-slow delay"><img src="assets/penguins/p23.webp" alt="Chubby penguin" class="pg " /></div>
       <div class="hh hh5 float-slow"><img src="assets/penguins/p02.webp" alt="Chubby penguin" class="pg " /></div>
       <div class="hh hh6 float-slow delay"><img src="assets/penguins/p34.webp" alt="Chubby penguin" class="pg " /></div>
-      <img data-mascot src="assets/pengu-mascot.png" alt="[COIN NAME] mascot" class="hero-mascot float" />
+      <img data-mascot src="assets/pengu-mascot.png" alt="Pengu mascot" class="hero-mascot float" />
     </div>
   </div>
   <div class="container hero-badges">
@@ -128,18 +136,52 @@
       <div class="side-pg sp1 float-slow"><img src="assets/penguins/p06.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/></div>
       <div class="side-pg sp2 float-slow delay"><img src="assets/penguins/p41.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/></div>
       <div class="side-pg sp3 float-slow"><img src="assets/penguins/p16.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/></div>
+      <div class="side-pg sp4 float-slow delay"><img src="assets/penguins/p25.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/></div>
+      <div class="side-badge"><span>❄️</span> 由社区发起 · Community-initiated</div>
     </div>
-    <div>
+    <div class="token-copy">
       <span class="eyebrow">The <span data-cfg="ticker">[$TICKER]</span> token</span>
       <h2>Meet <span data-cfg="coinName">[COIN NAME]</span></h2>
       <p class="body-lg"><span data-cfg="coinName">[COIN NAME]</span> (<span data-cfg="ticker">[$TICKER]</span>) is a community-led meme coin built around one idea: crypto should be fun, friendly and open to everyone. Our little mascot stands for good vibes, creativity and a community that shows up for each other.</p>
       <p class="body-lg">As a thank-you to one of the most creative communities in crypto, a portion of the supply is planned to be shared with holders of 胖企鹅、小企鹅 and 新企鹅 through a community-led airdrop.</p>
-      <div class="available-on">
-        <span>Available on</span>
-        <div class="chip-row">
-          <span class="chip">[DEX]</span>
-          <span class="chip">[Exchange]</span>
-          <span class="chip">[Wallet]</span>
+
+      <div class="token-card">
+        <div class="token-card-head">
+          <img data-mascot src="assets/pengu-mascot.png" alt="" />
+          <div><strong data-cfg="coinName">[COIN NAME]</strong><span>ERC-20 · <span data-cfg="chain">[CHAIN]</span></span></div>
+          <span class="token-status"><span class="dot"></span> Trading not open yet</span>
+        </div>
+        <div class="tf-grid">
+          <div class="tf"><span class="tf-ico">🏷️</span><span class="tf-label">Name</span><strong class="tf-value"><span data-cfg="coinName">[COIN NAME]</span> · <span data-cfg="ticker">[$TICKER]</span></strong></div>
+          <div class="tf"><span class="tf-ico">⛓️</span><span class="tf-label">Chain</span><strong class="tf-value" data-cfg="chain">[CHAIN]</strong></div>
+          <div class="tf"><span class="tf-ico">🪙</span><span class="tf-label">Total supply</span><strong class="tf-value">1,000,000,000</strong></div>
+          <div class="tf"><span class="tf-ico">⏳</span><span class="tf-label">Trading</span><strong class="tf-value">Not open yet</strong></div>
+          <div class="tf tf-wide"><span class="tf-ico">💙</span><span class="tf-label">Initiated by</span><strong class="tf-value">由社区发起 · Community-initiated</strong></div>
+          <div class="tf tf-wide"><span class="tf-ico">🎁</span><span class="tf-label">Airdrop for</span><strong class="tf-value">Holders of 胖企鹅、小企鹅 and 新企鹅</strong></div>
+        </div>
+        <div class="tf-ca">
+          <span class="ca-label">Contract</span>
+          <code class="ca-value" data-cfg="contractAddress">[CONTRACT ADDRESS]</code>
+          <button class="ca-copy" data-copy-ca type="button">Copy</button>
+        </div>
+        <div class="tf-dex">
+          <div class="tf-alloc-head"><span>DEX on Ethereum</span><span class="dex-soon">Coming · trading not open yet</span></div>
+          <a class="dex-item" href="https://app.uniswap.org/swap?chain=mainnet&amp;outputCurrency=0xE53A9fD34fFa1E2e67959353d21596DB9736a37c" target="_blank" rel="noopener noreferrer">
+            <img src="assets/dex/uniswap.png" alt="Uniswap" width="40" height="40" />
+            <span class="dex-name"><strong>Uniswap</strong><span>View <span data-cfg="ticker">[$TICKER]</span> on Uniswap</span></span>
+            <span class="dex-arrow" aria-hidden="true">↗</span>
+          </a>
+          <p class="dex-note">Trading is not open yet and there is no Uniswap pool for <span data-cfg="ticker">[$TICKER]</span> yet. Please wait for the official announcement before trading.</p>
+        </div>
+        <div class="tf-alloc">
+          <div class="tf-alloc-head"><span>Token allocation</span><a href="#tokenomics">Tokenomics →</a></div>
+          <div class="alloc-bar" aria-hidden="true"><i style="width:50%;background:#3aa6e0"></i><i style="width:20%;background:#8fd3f4"></i><i style="width:20%;background:#ffc24d"></i><i style="width:10%;background:#ffb3cc"></i></div>
+          <ul class="alloc-legend">
+            <li><i style="background:#3aa6e0"></i><span>Community airdrop</span><b>50%</b></li>
+            <li><i style="background:#8fd3f4"></i><span>Liquidity</span><b>20%</b></li>
+            <li><i style="background:#ffc24d"></i><span>Ecosystem &amp; marketing</span><b>20%</b></li>
+            <li><i style="background:#ffb3cc"></i><span>Team</span><b>10%</b></li>
+          </ul>
         </div>
       </div>
     </div>
@@ -257,7 +299,7 @@
           <p class="body-lg">Our community is planning to airdrop <span data-cfg="ticker">[$TICKER]</span> to holders of 胖企鹅、小企鹅 and 新企鹅 as a thank-you for the creativity and good vibes they bring to crypto. Details will be announced on our official channels.</p>
           <div class="status-row">
             <span class="status"><span class="dot"></span> Status: <strong data-cfg="airdrop.status">Coming soon</strong></span>
-            <span class="status plain">Snapshot: <strong data-cfg="airdrop.snapshotDate">[SNAPSHOT DATE]</strong></span>
+            <span class="status plain">Snapshot: <strong>To be announced</strong></span>
           </div>
         </div>
         <div class="airdrop-group"><div class="ag ag1"><img src="assets/penguins/p05.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/></div><div class="ag ag2"><img src="assets/penguins/p03.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/></div><div class="ag ag3"><img data-mascot src="assets/pengu-mascot.png" alt="" class="pg"/></div><div class="ag ag4"><img src="assets/penguins/p49.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/></div><div class="ag ag5"><img src="assets/penguins/p15.webp" alt="Chubby penguin" class="pg " loading="lazy" decoding="async"/></div></div>
@@ -273,7 +315,7 @@
           <h3>How it will work</h3>
           <ol class="how-list">
             <li><span>1</span><div><strong>Follow the announcements</strong><p>Join our X and Telegram to hear when the snapshot and rules are confirmed.</p></div></li>
-            <li><span>2</span><div><strong>Snapshot of penguin NFT holders</strong><p>Holdings of 胖企鹅、小企鹅 and 新企鹅 are recorded at the announced snapshot date: <span data-cfg="airdrop.snapshotDate">[SNAPSHOT DATE]</span>.</p></div></li>
+            <li><span>2</span><div><strong>Snapshot of penguin NFT holders</strong><p>Holdings of 胖企鹅、小企鹅 and 新企鹅 are recorded at the announced snapshot date, which will be announced in advance.</p></div></li>
             <li><span>3</span><div><strong>Distribution details published</strong><p>How and when <span data-cfg="ticker">[$TICKER]</span> is distributed will be explained on our official channels.</p></div></li>
           </ol>
         </div>
@@ -380,29 +422,40 @@
 <section class="section timeline-section" id="timeline">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Roadmap &amp; listings</span>
-      <h2>Collabs, listings &amp; milestones</h2>
+      <span class="eyebrow">Roadmap</span>
+      <h2>Milestones</h2>
+      <p>Dates that are not confirmed yet will be announced on our official channels.</p>
     </div>
     <ol class="timeline">
-      <li><span class="tl-date">[DATE]</span><div class="tl-body"><h3>Community launch</h3><p>Website, X and Telegram go live.</p></div></li>
-      <li><span class="tl-date">[DATE]</span><div class="tl-body"><h3>Token launch</h3><p><span data-cfg="ticker">[$TICKER]</span> goes live on <span data-cfg="chain">[CHAIN]</span>.</p></div></li>
-      <li><span class="tl-date">[DATE]</span><div class="tl-body"><h3>Airdrop snapshot for penguin NFT holders</h3><p>Snapshot date: <span data-cfg="airdrop.snapshotDate">[SNAPSHOT DATE]</span>.</p></div></li>
-      <li><span class="tl-date">[DATE]</span><div class="tl-body"><h3>Listings &amp; collaborations</h3><p>[Listing / collaboration announcement]</p></div></li>
+      <li class="done"><span class="tl-date">✓ Live</span><div class="tl-body"><h3>Community website</h3><p>The community website is live, with the official contract address published.</p></div></li>
+      <li class="done"><span class="tl-date">✓ Deployed</span><div class="tl-body"><h3>Token deployed on <span data-cfg="chain">[CHAIN]</span></h3><p><span data-cfg="ticker">[$TICKER]</span> is deployed with a fixed total supply of 1,000,000,000.</p></div></li>
+      <li><span class="tl-date">⏳ Not open yet</span><div class="tl-body"><h3>Trading opens</h3><p>Trading is not open yet. It will be announced on our official channels.</p></div></li>
+      <li><span class="tl-date">📅 To be announced</span><div class="tl-body"><h3>Airdrop snapshot for penguin NFT holders</h3><p>The snapshot date for holders of 胖企鹅、小企鹅 and 新企鹅 will be announced.</p></div></li>
+      <li><span class="tl-date">🎁 Coming soon</span><div class="tl-body"><h3>Community airdrop</h3><p>50% of the supply is allocated to the community airdrop. Distribution details will be published on our official channels.</p></div></li>
     </ol>
   </div>
 </section>
 
-<!-- 11. PARTNERS -->
+<!-- 11. QUICK FACTS -->
 <section class="section partners" id="partners">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Ecosystem</span>
-      <h2>Where to find us</h2>
-      <p>Exchanges, wallets and trackers will be listed here once confirmed.</p>
+      <span class="eyebrow">Pengu at a glance</span>
+      <h2>Everything in one huddle</h2>
+      <p>The key facts about <span data-cfg="coinName">[COIN NAME]</span>, all in one place.</p>
     </div>
-    <div class="logo-wall">
-      <span>[DEX]</span><span>[Exchange]</span><span>[Wallet]</span><span>[Tracker]</span><span>[Explorer]</span>
-      <span>[Bridge]</span><span>[Analytics]</span><span>[Marketplace]</span><span>[Launchpad]</span><span>[Partner]</span>
+    <div class="glance-grid">
+      <a class="glance" href="#token"><span class="g-ico">🪙</span><strong>1,000,000,000</strong><span>Total supply</span></a>
+      <a class="glance" href="#token"><span class="g-ico">⛓️</span><strong data-cfg="chain">[CHAIN]</strong><span>Chain</span></a>
+      <a class="glance" href="#tokenomics"><span class="g-ico">🎁</span><strong>50%</strong><span>Community airdrop</span></a>
+      <a class="glance" href="#how-to-buy"><span class="g-ico">⏳</span><strong>Not open yet</strong><span>Trading</span></a>
+      <a class="glance" href="#airdrop"><span class="g-ico">🐧</span><strong>胖企鹅、小企鹅、新企鹅</strong><span>Airdrop for holders of</span></a>
+      <a class="glance" data-social="x" href="#" target="_blank" rel="noopener"><span class="g-ico">𝕏</span><strong>@pudgypenguins</strong><span>Follow on X</span></a>
+    </div>
+    <div class="glance-ca">
+      <span class="ca-label">Contract</span>
+      <code class="ca-value" data-cfg="contractAddress">[CONTRACT ADDRESS]</code>
+      <button class="ca-copy" data-copy-ca type="button">Copy</button>
     </div>
   </div>
 </section>
@@ -420,7 +473,7 @@
       <details class="faq-item"><summary><span class="faq-q">What is <span data-cfg="coinName">[COIN NAME]</span>?</span><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p><span data-cfg="coinName">[COIN NAME]</span> (<span data-cfg="ticker">[$TICKER]</span>) is a community-led meme coin on <span data-cfg="chain">[CHAIN]</span>, made by the community for the community.</p></div></details>
       <details class="faq-item"><summary><span class="faq-q">Who is behind it?</span><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>It is a community-initiated project: <span class="pill-inline">由社区发起 · Community-initiated</span>.</p></div></details>
       <details class="faq-item"><summary><span class="faq-q">Who can receive the airdrop?</span><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>The community-led airdrop is planned for holders of 胖企鹅、小企鹅 and 新企鹅.</p></div></details>
-      <details class="faq-item"><summary><span class="faq-q">When is the airdrop?</span><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>The snapshot date is <span data-cfg="airdrop.snapshotDate">[SNAPSHOT DATE]</span>. Timing and distribution details will be announced on our official X and Telegram.</p></div></details>
+      <details class="faq-item"><summary><span class="faq-q">When is the airdrop?</span><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>The snapshot date will be announced. Timing and distribution details will be announced on our official X and Telegram.</p></div></details>
       <details class="faq-item"><summary><span class="faq-q">Do I need to connect my wallet to check the airdrop?</span><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>No. This website does not ask you to connect a wallet or sign anything. Any claim details, if needed, will only be announced on our official channels.</p></div></details>
       <details class="faq-item"><summary><span class="faq-q">How do I stay safe?</span><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>We will never ask for your seed phrase or private key, and we will never DM you first asking for funds. Always verify the contract address shown on this site before buying.</p></div></details>
       <details class="faq-item"><summary><span class="faq-q">Where can I buy <span data-cfg="ticker">[$TICKER]</span>?</span><span class="faq-ico" aria-hidden="true"></span></summary><div class="faq-a"><p>Trading is not open yet. The official contract address is shown on this site. Exchange and DEX links will be listed once trading opens.</p></div></details>
@@ -464,5 +517,6 @@
 
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
+<script src="js/i18n.js"></script>
 </body>
 </html>
