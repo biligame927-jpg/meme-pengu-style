@@ -2065,11 +2065,8 @@
   }
 
   function detect() {
+    // Default language is English. Only a language the visitor picked is remembered.
     try { var s = normalize(localStorage.getItem(KEY)); if (s) return s; } catch (e) {}
-    var l = String(navigator.language || (navigator.languages && navigator.languages[0]) || "en").toLowerCase();
-    if (l.indexOf("zh") === 0) return "zh-TW";
-    var two = l.slice(0, 2);
-    if (two === "ja" || two === "ko" || two === "fr" || two === "es" || two === "de") return two;
     return "en";
   }
 
