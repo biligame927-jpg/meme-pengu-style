@@ -796,3 +796,8 @@ a.os-item:hover{transform:translateY(-2px)}
 
 .hero-issue{display:inline-flex;align-items:center;gap:8px;margin:12px 0 4px;padding:8px 14px;border-radius:999px;background:#fff8e8;border:1.5px solid #ffe1a3;color:var(--navy);font-weight:800}
 .hero-issue strong{font-family:var(--head);font-size:1.15rem}
+
+.hero-price{display:flex;align-items:baseline;gap:14px;width:fit-content;max-width:100%;margin:22px 0 0;padding:14px 22px;border-radius:22px;background:linear-gradient(180deg,#fff7df,#ffe7a8);border:2px solid #f0c14b;box-shadow:0 10px 24px rgba(196,140,20,.16);color:var(--navy)}
+.hero-price-label{font-weight:900;font-size:1.05rem;letter-spacing:.02em}
+.hero-price-value{font-family:var(--head);font-weight:700;font-size:2.4rem;line-height:1;color:#b86e00}
+@media (max-width:600px){.hero-price{width:100%;justify-content:space-between;padding:16px 18px}.hero-price-value{font-size:2.2rem}}

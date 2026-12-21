@@ -45,6 +45,6 @@ window.SITE_CONFIG = {
   airdrop: {
     status: "Coming soon",
     snapshotDate: "[SNAPSHOT DATE]",
-    eligibility: "Holders of 胖企鹅、小企鹅 and 新企鹅"
+    eligibility: "Holders of Pudgy Penguins, Lil Pudgys and New Penguins"
   }
 };
