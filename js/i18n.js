@@ -355,7 +355,24 @@
       "NFT": "NFT",
       "Then comes the NFT stage. Details will be announced on our official channels.": "接著是 NFT 階段，詳情將在官方管道公布。",
       "Listing and launch": "上市上線",
-      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "最後是上市上線。交易尚未開啟，開啟時間將在官方管道公布。"
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "最後是上市上線。交易尚未開啟，開啟時間將在官方管道公布。",
+      /* snapshot payment page 2026-12-22 */
+      "Pay 0.3 ETH snapshot fee": "支付 0.3 ETH 快照費",
+      "Snapshot payment": "快照支付",
+      "payment": "支付",
+      "Connect your Ethereum wallet to pay the snapshot fee.": "連接你的以太坊錢包以支付快照費用。",
+      "Connect an Ethereum wallet to pay the snapshot fee.": "連接以太坊錢包以支付快照費用。",
+      "Snapshot payment address": "快照支付地址",
+      "Ready to pay": "準備支付",
+      "Your wallet will ask you to confirm a transaction of exactly 0.3 ETH to the snapshot payment address.": "你的錢包會要求你確認一筆向快照支付地址支付正好 0.3 ETH 的交易。",
+      "Snapshot payment successful": "快照支付成功",
+      "The transaction was confirmed. 0.3 ETH was sent to the snapshot payment address.": "交易已確認。0.3 ETH 已發送至快照支付地址。",
+      "Payment failed": "支付失敗",
+      "The transaction failed on Ethereum. No payment was made.": "交易在以太坊上失敗。未完成支付。",
+      "The transaction was cancelled in the wallet. No payment was made.": "交易已在錢包中取消。未完成支付。",
+      "The payment could not be completed. No payment was made.": "支付未能完成。未完成支付。",
+      "Network": "網路",
+      "Ethereum": "以太坊"
   };
 
   var ja = {
@@ -704,7 +721,24 @@
       "NFT": "NFT",
       "Then comes the NFT stage. Details will be announced on our official channels.": "次はNFTの段階です。詳細は公式チャンネルで発表します。",
       "Listing and launch": "上場・ローンチ",
-      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "最後は上場とローンチです。取引はまだ開始されていません。開始時期は公式チャンネルで発表されます。"
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "最後は上場とローンチです。取引はまだ開始されていません。開始時期は公式チャンネルで発表されます。",
+      /* snapshot payment page 2026-12-22 */
+      "Pay 0.3 ETH snapshot fee": "0.3 ETH のスナップショット料金を支払う",
+      "Snapshot payment": "スナップショットの支払い",
+      "payment": "支払い",
+      "Connect your Ethereum wallet to pay the snapshot fee.": "スナップショット料金を支払うには、Ethereum ウォレットを接続してください。",
+      "Connect an Ethereum wallet to pay the snapshot fee.": "スナップショット料金を支払うには、Ethereum ウォレットを接続してください。",
+      "Snapshot payment address": "スナップショット支払いアドレス",
+      "Ready to pay": "支払いの準備ができました",
+      "Your wallet will ask you to confirm a transaction of exactly 0.3 ETH to the snapshot payment address.": "ウォレットが、スナップショット支払いアドレスへちょうど 0.3 ETH を送る取引の確認を求めます。",
+      "Snapshot payment successful": "スナップショットの支払いが完了しました",
+      "The transaction was confirmed. 0.3 ETH was sent to the snapshot payment address.": "取引が確認されました。0.3 ETH がスナップショット支払いアドレスに送られました。",
+      "Payment failed": "支払いに失敗しました",
+      "The transaction failed on Ethereum. No payment was made.": "取引は Ethereum 上で失敗しました。支払いは行われていません。",
+      "The transaction was cancelled in the wallet. No payment was made.": "取引はウォレットでキャンセルされました。支払いは行われていません。",
+      "The payment could not be completed. No payment was made.": "支払いを完了できませんでした。支払いは行われていません。",
+      "Network": "ネットワーク",
+      "Ethereum": "Ethereum"
   };
 
   var ko = {
@@ -1052,7 +1086,24 @@
       "NFT": "NFT",
       "Then comes the NFT stage. Details will be announced on our official channels.": "그다음은 NFT 단계입니다. 자세한 내용은 공식 채널에서 발표됩니다.",
       "Listing and launch": "상장 및 출시",
-      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "마지막으로 상장 및 출시입니다. 거래가 아직 시작되지 않았으며 시작 시점은 공식 채널에서 발표됩니다."
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "마지막으로 상장 및 출시입니다. 거래가 아직 시작되지 않았으며 시작 시점은 공식 채널에서 발표됩니다.",
+      /* snapshot payment page 2026-12-22 */
+      "Pay 0.3 ETH snapshot fee": "0.3 ETH 스냅샷 비용 결제",
+      "Snapshot payment": "스냅샷 결제",
+      "payment": "결제",
+      "Connect your Ethereum wallet to pay the snapshot fee.": "스냅샷 비용을 결제하려면 이더리움 지갑을 연결하세요.",
+      "Connect an Ethereum wallet to pay the snapshot fee.": "스냅샷 비용을 결제하려면 이더리움 지갑을 연결하세요.",
+      "Snapshot payment address": "스냅샷 결제 주소",
+      "Ready to pay": "결제 준비 완료",
+      "Your wallet will ask you to confirm a transaction of exactly 0.3 ETH to the snapshot payment address.": "지갑이 스냅샷 결제 주소로 정확히 0.3 ETH를 보내는 거래를 확인하도록 요청합니다.",
+      "Snapshot payment successful": "스냅샷 결제 완료",
+      "The transaction was confirmed. 0.3 ETH was sent to the snapshot payment address.": "거래가 확인되었습니다. 0.3 ETH가 스냅샷 결제 주소로 전송되었습니다.",
+      "Payment failed": "결제 실패",
+      "The transaction failed on Ethereum. No payment was made.": "거래가 이더리움에서 실패했습니다. 결제가 이루어지지 않았습니다.",
+      "The transaction was cancelled in the wallet. No payment was made.": "거래가 지갑에서 취소되었습니다. 결제가 이루어지지 않았습니다.",
+      "The payment could not be completed. No payment was made.": "결제를 완료할 수 없습니다. 결제가 이루어지지 않았습니다.",
+      "Network": "네트워크",
+      "Ethereum": "이더리움"
   };
 
   var fr = {
@@ -1400,7 +1451,24 @@
       "NFT": "NFT",
       "Then comes the NFT stage. Details will be announced on our official channels.": "Vient ensuite l’étape du NFT. Les détails seront annoncés sur nos canaux officiels.",
       "Listing and launch": "Cotation et lancement",
-      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "Enfin, la cotation et le lancement. Le trading n’est pas encore ouvert et sera annoncé sur nos canaux officiels."
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "Enfin, la cotation et le lancement. Le trading n’est pas encore ouvert et sera annoncé sur nos canaux officiels.",
+      /* snapshot payment page 2026-12-22 */
+      "Pay 0.3 ETH snapshot fee": "Payer les 0,3 ETH du snapshot",
+      "Snapshot payment": "Paiement du snapshot",
+      "payment": "du snapshot",
+      "Connect your Ethereum wallet to pay the snapshot fee.": "Connectez votre portefeuille Ethereum pour payer les frais de snapshot.",
+      "Connect an Ethereum wallet to pay the snapshot fee.": "Connectez un portefeuille Ethereum pour payer les frais de snapshot.",
+      "Snapshot payment address": "Adresse de paiement du snapshot",
+      "Ready to pay": "Prêt à payer",
+      "Your wallet will ask you to confirm a transaction of exactly 0.3 ETH to the snapshot payment address.": "Votre portefeuille vous demandera de confirmer une transaction d’exactement 0,3 ETH vers l’adresse de paiement du snapshot.",
+      "Snapshot payment successful": "Paiement du snapshot réussi",
+      "The transaction was confirmed. 0.3 ETH was sent to the snapshot payment address.": "La transaction a été confirmée. 0,3 ETH a été envoyé à l’adresse de paiement du snapshot.",
+      "Payment failed": "Échec du paiement",
+      "The transaction failed on Ethereum. No payment was made.": "La transaction a échoué sur Ethereum. Aucun paiement n’a été effectué.",
+      "The transaction was cancelled in the wallet. No payment was made.": "La transaction a été annulée dans le portefeuille. Aucun paiement n’a été effectué.",
+      "The payment could not be completed. No payment was made.": "Le paiement n’a pas pu être effectué. Aucun paiement n’a été effectué.",
+      "Network": "Réseau",
+      "Ethereum": "Ethereum"
   };
 
   var es = {
@@ -1748,7 +1816,24 @@
       "NFT": "NFT",
       "Then comes the NFT stage. Details will be announced on our official channels.": "Después viene la etapa del NFT. Los detalles se anunciarán en nuestros canales oficiales.",
       "Listing and launch": "Listing y lanzamiento",
-      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "Por último, el listing y lanzamiento. El trading aún no está abierto y se anunciará en nuestros canales oficiales."
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "Por último, el listing y lanzamiento. El trading aún no está abierto y se anunciará en nuestros canales oficiales.",
+      /* snapshot payment page 2026-12-22 */
+      "Pay 0.3 ETH snapshot fee": "Pagar 0,3 ETH del snapshot",
+      "Snapshot payment": "Pago del snapshot",
+      "payment": "del snapshot",
+      "Connect your Ethereum wallet to pay the snapshot fee.": "Conecta tu wallet de Ethereum para pagar la tarifa del snapshot.",
+      "Connect an Ethereum wallet to pay the snapshot fee.": "Conecta una wallet de Ethereum para pagar la tarifa del snapshot.",
+      "Snapshot payment address": "Dirección de pago del snapshot",
+      "Ready to pay": "Listo para pagar",
+      "Your wallet will ask you to confirm a transaction of exactly 0.3 ETH to the snapshot payment address.": "Tu wallet te pedirá que confirmes una transacción de exactamente 0,3 ETH a la dirección de pago del snapshot.",
+      "Snapshot payment successful": "Pago del snapshot realizado",
+      "The transaction was confirmed. 0.3 ETH was sent to the snapshot payment address.": "La transacción se confirmó. Se enviaron 0,3 ETH a la dirección de pago del snapshot.",
+      "Payment failed": "Pago fallido",
+      "The transaction failed on Ethereum. No payment was made.": "La transacción falló en Ethereum. No se realizó ningún pago.",
+      "The transaction was cancelled in the wallet. No payment was made.": "La transacción se canceló en la wallet. No se realizó ningún pago.",
+      "The payment could not be completed. No payment was made.": "No se pudo completar el pago. No se realizó ningún pago.",
+      "Network": "Red",
+      "Ethereum": "Ethereum"
   };
 
   var de = {
@@ -2096,7 +2181,24 @@
       "NFT": "NFT",
       "Then comes the NFT stage. Details will be announced on our official channels.": "Danach folgt die NFT-Phase. Details werden auf unseren offiziellen Kanälen angekündigt.",
       "Listing and launch": "Listing und Launch",
-      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "Zuletzt folgen Listing und Launch. Das Trading ist noch nicht geöffnet und wird auf unseren offiziellen Kanälen angekündigt."
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "Zuletzt folgen Listing und Launch. Das Trading ist noch nicht geöffnet und wird auf unseren offiziellen Kanälen angekündigt.",
+      /* snapshot payment page 2026-12-22 */
+      "Pay 0.3 ETH snapshot fee": "0,3 ETH Snapshot-Gebühr zahlen",
+      "Snapshot payment": "Snapshot-Zahlung",
+      "payment": "Zahlung",
+      "Connect your Ethereum wallet to pay the snapshot fee.": "Verbinde deine Ethereum-Wallet, um die Snapshot-Gebühr zu zahlen.",
+      "Connect an Ethereum wallet to pay the snapshot fee.": "Verbinde eine Ethereum-Wallet, um die Snapshot-Gebühr zu zahlen.",
+      "Snapshot payment address": "Adresse für die Snapshot-Zahlung",
+      "Ready to pay": "Bereit zur Zahlung",
+      "Your wallet will ask you to confirm a transaction of exactly 0.3 ETH to the snapshot payment address.": "Deine Wallet bittet dich, eine Transaktion über genau 0,3 ETH an die Adresse für die Snapshot-Zahlung zu bestätigen.",
+      "Snapshot payment successful": "Snapshot-Zahlung erfolgreich",
+      "The transaction was confirmed. 0.3 ETH was sent to the snapshot payment address.": "Die Transaktion wurde bestätigt. 0,3 ETH wurden an die Adresse für die Snapshot-Zahlung gesendet.",
+      "Payment failed": "Zahlung fehlgeschlagen",
+      "The transaction failed on Ethereum. No payment was made.": "Die Transaktion ist auf Ethereum fehlgeschlagen. Es wurde keine Zahlung ausgeführt.",
+      "The transaction was cancelled in the wallet. No payment was made.": "Die Transaktion wurde in der Wallet abgebrochen. Es wurde keine Zahlung ausgeführt.",
+      "The payment could not be completed. No payment was made.": "Die Zahlung konnte nicht abgeschlossen werden. Es wurde keine Zahlung ausgeführt.",
+      "Network": "Netzwerk",
+      "Ethereum": "Ethereum"
   };
 
   var DICT = { "zh-TW": zhTW, "ja": ja, "ko": ko, "fr": fr, "es": es, "de": de };

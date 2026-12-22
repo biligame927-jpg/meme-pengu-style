@@ -826,3 +826,7 @@ a.os-item:hover{transform:translateY(-2px)}
 .order-steps .btn{margin-top:14px}
 .order-steps .step h3{margin-bottom:.3em}
 @media (max-width:600px){.airdrop-new{grid-template-columns:1fr;padding:22px}.airdrop-new-art{width:84px;height:84px}}
+
+/* Snapshot payment entry (2026-12-22) */
+.snap-pay-link{margin-top:12px}
+#snapAddr{word-break:break-all}
