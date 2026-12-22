@@ -346,7 +346,7 @@
       /* draft 2026-12-22 additions */
       "In progress": "進行中",
       "Snapshot payment:": "快照支付：",
-      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 快照需要支付 0.3 ETH。",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 快照需要支付 0.3 ETH。快照完畢後退還，不用等待 OpenSea 開放交易。",
       "✨ New": "✨ 新增",
       "New Penguins holders airdrop": "新企鹅持有者空投",
       "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "面向新企鹅持有者的空投。新企鹅持有者的快照日期是 2026年12月22日。",
@@ -695,7 +695,7 @@
       /* draft 2026-12-22 additions */
       "In progress": "進行中",
       "Snapshot payment:": "スナップショットの支払い：",
-      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 スナップショットには 0.3 ETH の支払いが必要です。",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 スナップショットには 0.3 ETH の支払いが必要です。スナップショット完了後に返金されます。OpenSea の取引開始を待つ必要はありません。",
       "✨ New": "✨ 新規",
       "New Penguins holders airdrop": "New Penguins保有者向けエアドロップ",
       "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "New Penguinsの保有者向けに新しいエアドロップを追加しました。New Penguins保有者のスナップショット日は2026年12月22日です。",
@@ -1043,7 +1043,7 @@
       /* draft 2026-12-22 additions */
       "In progress": "진행 중",
       "Snapshot payment:": "스냅샷 결제:",
-      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 스냅샷에는 0.3 ETH 결제가 필요합니다.",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 스냅샷에는 0.3 ETH 결제가 필요합니다. 스냅샷이 완료되면 환불되며, OpenSea 거래 개시까지 기다릴 필요가 없습니다.",
       "✨ New": "✨ 신규",
       "New Penguins holders airdrop": "New Penguins 보유자 에어드롭",
       "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "New Penguins 보유자를 위한 새로운 에어드롭이 추가되었습니다. New Penguins 보유자의 스냅샷 날짜는 2026년 12월 22일입니다.",
@@ -1391,7 +1391,7 @@
       /* draft 2026-12-22 additions */
       "In progress": "En cours",
       "Snapshot payment:": "Paiement du snapshot :",
-      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 Le snapshot nécessite un paiement de 0,3 ETH.",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 Le snapshot nécessite un paiement de 0,3 ETH. Il sera remboursé une fois le snapshot terminé, sans attendre l’ouverture des échanges sur OpenSea.",
       "✨ New": "✨ Nouveau",
       "New Penguins holders airdrop": "Airdrop pour les détenteurs de New Penguins",
       "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "Un nouvel airdrop est ajouté pour les détenteurs de New Penguins. Le snapshot des détenteurs de New Penguins a lieu le 22 décembre 2026.",
@@ -1739,7 +1739,7 @@
       /* draft 2026-12-22 additions */
       "In progress": "En curso",
       "Snapshot payment:": "Pago del snapshot:",
-      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 El snapshot requiere un pago de 0,3 ETH.",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 El snapshot requiere un pago de 0,3 ETH. Se reembolsará cuando el snapshot se complete, sin necesidad de esperar a que OpenSea abra el trading.",
       "✨ New": "✨ Nuevo",
       "New Penguins holders airdrop": "Airdrop para holders de New Penguins",
       "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "Se añade un nuevo airdrop para los holders de New Penguins. El snapshot de los holders de New Penguins es el 22 de diciembre de 2026.",
@@ -2087,7 +2087,7 @@
       /* draft 2026-12-22 additions */
       "In progress": "In Bearbeitung",
       "Snapshot payment:": "Snapshot-Zahlung:",
-      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 Für den Snapshot ist eine Zahlung von 0,3 ETH erforderlich.",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 Für den Snapshot ist eine Zahlung von 0,3 ETH erforderlich. Der Betrag wird nach Abschluss des Snapshots zurückerstattet, ohne dass auf die Öffnung des Handels auf OpenSea gewartet werden muss.",
       "✨ New": "✨ Neu",
       "New Penguins holders airdrop": "Airdrop für New-Penguins-Holder",
       "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "Ein neuer Airdrop für Holder von New Penguins wurde hinzugefügt. Der Snapshot für Holder von New Penguins ist am 22. Dezember 2026.",
