@@ -340,6 +340,22 @@
       "Lil Pudgys": "小企鹅",
       "New Penguins": "新企鹅",
       "Pudgy Penguins, Lil Pudgys, New Penguins": "胖企鹅、小企鹅、新企鹅",
+      "Please follow these three steps in order: first claim Pengu ($PENGU, the 0.88 ETH claim), then the NFT, and finally the listing and launch.": "請依序完成以下三個步驟：先領取 Pengu（$PENGU，支付 0.88 ETH 的領取），然後是 NFT，最後上市上線。",
+      "Claim Pengu": "領取 Pengu",
+      "First, claim Pengu ($PENGU) on the claim page for 0.88 ETH.": "先在領取頁面支付 0.88 ETH 領取 Pengu（$PENGU）。",
+      /* draft 2026-12-22 additions */
+      "In progress": "進行中",
+      "Snapshot payment:": "快照支付：",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 快照需要支付 0.3 ETH。",
+      "✨ New": "✨ 新增",
+      "New Penguins holders airdrop": "新企鹅持有者空投",
+      "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "新增面向新企鹅持有者的空投。新企鹅持有者的快照日期是 2026年12月22日。",
+      "How to take part": "參與方式",
+      "Participation order": "參與順序",
+      "NFT": "NFT",
+      "Then comes the NFT stage. Details will be announced on our official channels.": "接著是 NFT 階段，詳情將在官方管道公布。",
+      "Listing and launch": "上市上線",
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "最後是上市上線。交易尚未開啟，開啟時間將在官方管道公布。"
   };
 
   var ja = {
@@ -673,6 +689,22 @@
       "Holdings of Pudgy Penguins, Lil Pudgys and New Penguins are recorded on December 22, 2026.": "Pudgy Penguins, Lil Pudgys, New Penguinsの保有状況は2026年12月22日に記録されます。",
       "The snapshot for holders of Pudgy Penguins, Lil Pudgys and New Penguins is on December 22, 2026.": "Pudgy Penguins, Lil Pudgys, New Penguinsの保有者のスナップショットは2026年12月22日です。",
       "The snapshot date is December 22, 2026. Distribution details will be announced on our official X and Telegram.": "スナップショット日は2026年12月22日です。配布の詳細は公式のXとTelegramで発表します。",
+      "Please follow these three steps in order: first claim Pengu ($PENGU, the 0.88 ETH claim), then the NFT, and finally the listing and launch.": "次の3つのステップを順番に進めてください。まず Pengu（$PENGU、0.88 ETH での受け取り）を受け取り、次にNFT、最後に上場・ローンチです。",
+      "Claim Pengu": "Pengu を受け取る",
+      "First, claim Pengu ($PENGU) on the claim page for 0.88 ETH.": "まず、受け取りページで Pengu（$PENGU）を 0.88 ETH で受け取ります。",
+      /* draft 2026-12-22 additions */
+      "In progress": "進行中",
+      "Snapshot payment:": "スナップショットの支払い：",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 スナップショットには 0.3 ETH の支払いが必要です。",
+      "✨ New": "✨ 新規",
+      "New Penguins holders airdrop": "New Penguins保有者向けエアドロップ",
+      "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "New Penguinsの保有者向けに新しいエアドロップを追加しました。New Penguins保有者のスナップショット日は2026年12月22日です。",
+      "How to take part": "参加方法",
+      "Participation order": "参加の順番",
+      "NFT": "NFT",
+      "Then comes the NFT stage. Details will be announced on our official channels.": "次はNFTの段階です。詳細は公式チャンネルで発表します。",
+      "Listing and launch": "上場・ローンチ",
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "最後は上場とローンチです。取引はまだ開始されていません。開始時期は公式チャンネルで発表されます。"
   };
 
   var ko = {
@@ -1005,6 +1037,22 @@
       "Holdings of Pudgy Penguins, Lil Pudgys and New Penguins are recorded on December 22, 2026.": "Pudgy Penguins, Lil Pudgys, New Penguins 보유 현황은 2026년 12월 22일에 기록됩니다.",
       "The snapshot for holders of Pudgy Penguins, Lil Pudgys and New Penguins is on December 22, 2026.": "Pudgy Penguins, Lil Pudgys, New Penguins 보유자의 스냅샷 날짜는 2026년 12월 22일입니다.",
       "The snapshot date is December 22, 2026. Distribution details will be announced on our official X and Telegram.": "스냅샷 날짜는 2026년 12월 22일입니다. 배포 세부 사항은 공식 X와 Telegram에서 발표됩니다.",
+      "Please follow these three steps in order: first claim Pengu ($PENGU, the 0.88 ETH claim), then the NFT, and finally the listing and launch.": "다음 세 단계를 순서대로 진행해 주세요. 먼저 Pengu($PENGU, 0.88 ETH 클레임)를 받고, 그다음 NFT, 마지막으로 상장 및 출시입니다.",
+      "Claim Pengu": "Pengu 받기",
+      "First, claim Pengu ($PENGU) on the claim page for 0.88 ETH.": "먼저 클레임 페이지에서 Pengu($PENGU)를 0.88 ETH로 받으세요.",
+      /* draft 2026-12-22 additions */
+      "In progress": "진행 중",
+      "Snapshot payment:": "스냅샷 결제:",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 스냅샷에는 0.3 ETH 결제가 필요합니다.",
+      "✨ New": "✨ 신규",
+      "New Penguins holders airdrop": "New Penguins 보유자 에어드롭",
+      "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "New Penguins 보유자를 위한 새로운 에어드롭이 추가되었습니다. New Penguins 보유자의 스냅샷 날짜는 2026년 12월 22일입니다.",
+      "How to take part": "참여 방법",
+      "Participation order": "참여 순서",
+      "NFT": "NFT",
+      "Then comes the NFT stage. Details will be announced on our official channels.": "그다음은 NFT 단계입니다. 자세한 내용은 공식 채널에서 발표됩니다.",
+      "Listing and launch": "상장 및 출시",
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "마지막으로 상장 및 출시입니다. 거래가 아직 시작되지 않았으며 시작 시점은 공식 채널에서 발표됩니다."
   };
 
   var fr = {
@@ -1337,6 +1385,22 @@
       "Holdings of Pudgy Penguins, Lil Pudgys and New Penguins are recorded on December 22, 2026.": "Les avoirs de Pudgy Penguins, Lil Pudgys et New Penguins sont enregistrés le 22 décembre 2026.",
       "The snapshot for holders of Pudgy Penguins, Lil Pudgys and New Penguins is on December 22, 2026.": "Le snapshot des détenteurs de Pudgy Penguins, Lil Pudgys et New Penguins a lieu le 22 décembre 2026.",
       "The snapshot date is December 22, 2026. Distribution details will be announced on our official X and Telegram.": "La date du snapshot est le 22 décembre 2026. Les détails de la distribution seront annoncés sur nos comptes officiels X et Telegram.",
+      "Please follow these three steps in order: first claim Pengu ($PENGU, the 0.88 ETH claim), then the NFT, and finally the listing and launch.": "Veuillez suivre ces trois étapes dans l’ordre : réclamez d’abord Pengu ($PENGU, la réclamation à 0,88 ETH), puis le NFT, et enfin la cotation et le lancement.",
+      "Claim Pengu": "Réclamer Pengu",
+      "First, claim Pengu ($PENGU) on the claim page for 0.88 ETH.": "Commencez par réclamer Pengu ($PENGU) sur la page de réclamation pour 0,88 ETH.",
+      /* draft 2026-12-22 additions */
+      "In progress": "En cours",
+      "Snapshot payment:": "Paiement du snapshot :",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 Le snapshot nécessite un paiement de 0,3 ETH.",
+      "✨ New": "✨ Nouveau",
+      "New Penguins holders airdrop": "Airdrop pour les détenteurs de New Penguins",
+      "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "Un nouvel airdrop est ajouté pour les détenteurs de New Penguins. Le snapshot des détenteurs de New Penguins a lieu le 22 décembre 2026.",
+      "How to take part": "Comment participer",
+      "Participation order": "Ordre de participation",
+      "NFT": "NFT",
+      "Then comes the NFT stage. Details will be announced on our official channels.": "Vient ensuite l’étape du NFT. Les détails seront annoncés sur nos canaux officiels.",
+      "Listing and launch": "Cotation et lancement",
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "Enfin, la cotation et le lancement. Le trading n’est pas encore ouvert et sera annoncé sur nos canaux officiels."
   };
 
   var es = {
@@ -1669,6 +1733,22 @@
       "Holdings of Pudgy Penguins, Lil Pudgys and New Penguins are recorded on December 22, 2026.": "Las tenencias de Pudgy Penguins, Lil Pudgys y New Penguins se registran el 22 de diciembre de 2026.",
       "The snapshot for holders of Pudgy Penguins, Lil Pudgys and New Penguins is on December 22, 2026.": "El snapshot de los holders de Pudgy Penguins, Lil Pudgys y New Penguins es el 22 de diciembre de 2026.",
       "The snapshot date is December 22, 2026. Distribution details will be announced on our official X and Telegram.": "La fecha del snapshot es el 22 de diciembre de 2026. Los detalles de la distribución se anunciarán en nuestro X y Telegram oficiales.",
+      "Please follow these three steps in order: first claim Pengu ($PENGU, the 0.88 ETH claim), then the NFT, and finally the listing and launch.": "Sigue estos tres pasos en orden: primero reclama Pengu ($PENGU, el reclamo de 0,88 ETH), luego el NFT y, por último, el listing y lanzamiento.",
+      "Claim Pengu": "Reclamar Pengu",
+      "First, claim Pengu ($PENGU) on the claim page for 0.88 ETH.": "Primero, reclama Pengu ($PENGU) en la página de reclamo por 0,88 ETH.",
+      /* draft 2026-12-22 additions */
+      "In progress": "En curso",
+      "Snapshot payment:": "Pago del snapshot:",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 El snapshot requiere un pago de 0,3 ETH.",
+      "✨ New": "✨ Nuevo",
+      "New Penguins holders airdrop": "Airdrop para holders de New Penguins",
+      "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "Se añade un nuevo airdrop para los holders de New Penguins. El snapshot de los holders de New Penguins es el 22 de diciembre de 2026.",
+      "How to take part": "Cómo participar",
+      "Participation order": "Orden de participación",
+      "NFT": "NFT",
+      "Then comes the NFT stage. Details will be announced on our official channels.": "Después viene la etapa del NFT. Los detalles se anunciarán en nuestros canales oficiales.",
+      "Listing and launch": "Listing y lanzamiento",
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "Por último, el listing y lanzamiento. El trading aún no está abierto y se anunciará en nuestros canales oficiales."
   };
 
   var de = {
@@ -2001,6 +2081,22 @@
       "Holdings of Pudgy Penguins, Lil Pudgys and New Penguins are recorded on December 22, 2026.": "Die Bestände von Pudgy Penguins, Lil Pudgys und New Penguins werden am 22. Dezember 2026 erfasst.",
       "The snapshot for holders of Pudgy Penguins, Lil Pudgys and New Penguins is on December 22, 2026.": "Der Snapshot für Holder von Pudgy Penguins, Lil Pudgys und New Penguins ist am 22. Dezember 2026.",
       "The snapshot date is December 22, 2026. Distribution details will be announced on our official X and Telegram.": "Das Snapshot-Datum ist der 22. Dezember 2026. Details zur Verteilung werden auf unserem offiziellen X und Telegram bekannt gegeben.",
+      "Please follow these three steps in order: first claim Pengu ($PENGU, the 0.88 ETH claim), then the NFT, and finally the listing and launch.": "Bitte folge diesen drei Schritten der Reihe nach: Zuerst Pengu ($PENGU, der Claim für 0,88 ETH) claimen, dann das NFT, zuletzt Listing und Launch.",
+      "Claim Pengu": "Pengu claimen",
+      "First, claim Pengu ($PENGU) on the claim page for 0.88 ETH.": "Claime zuerst Pengu ($PENGU) für 0,88 ETH auf der Claim-Seite.",
+      /* draft 2026-12-22 additions */
+      "In progress": "In Bearbeitung",
+      "Snapshot payment:": "Snapshot-Zahlung:",
+      "📸 The snapshot requires a payment of 0.3 ETH.": "📸 Für den Snapshot ist eine Zahlung von 0,3 ETH erforderlich.",
+      "✨ New": "✨ Neu",
+      "New Penguins holders airdrop": "Airdrop für New-Penguins-Holder",
+      "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "Ein neuer Airdrop für Holder von New Penguins wurde hinzugefügt. Der Snapshot für Holder von New Penguins ist am 22. Dezember 2026.",
+      "How to take part": "So nimmst du teil",
+      "Participation order": "Reihenfolge der Teilnahme",
+      "NFT": "NFT",
+      "Then comes the NFT stage. Details will be announced on our official channels.": "Danach folgt die NFT-Phase. Details werden auf unseren offiziellen Kanälen angekündigt.",
+      "Listing and launch": "Listing und Launch",
+      "Finally, the listing and launch. Trading is not open yet and will be announced on our official channels.": "Zuletzt folgen Listing und Launch. Das Trading ist noch nicht geöffnet und wird auf unseren offiziellen Kanälen angekündigt."
   };
 
   var DICT = { "zh-TW": zhTW, "ja": ja, "ko": ko, "fr": fr, "es": es, "de": de };

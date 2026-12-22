@@ -43,7 +43,7 @@ window.SITE_CONFIG = {
   ],
 
   airdrop: {
-    status: "Coming soon",
+    status: "In progress",
     snapshotDate: "[SNAPSHOT DATE]",
     eligibility: "Holders of Pudgy Penguins, Lil Pudgys and New Penguins"
   }
