@@ -349,7 +349,7 @@
       "📸 The snapshot requires a payment of 0.3 ETH.": "📸 快照需要支付 0.3 ETH。",
       "✨ New": "✨ 新增",
       "New Penguins holders airdrop": "新企鹅持有者空投",
-      "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "新增面向新企鹅持有者的空投。新企鹅持有者的快照日期是 2026年12月22日。",
+      "A new airdrop is added for New Penguins holders. The snapshot for New Penguins holders is on December 22, 2026.": "面向新企鹅持有者的空投。新企鹅持有者的快照日期是 2026年12月22日。",
       "How to take part": "參與方式",
       "Participation order": "參與順序",
       "NFT": "NFT",
