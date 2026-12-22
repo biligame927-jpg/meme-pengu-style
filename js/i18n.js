@@ -372,7 +372,12 @@
       "The transaction was cancelled in the wallet. No payment was made.": "交易已在錢包中取消。未完成支付。",
       "The payment could not be completed. No payment was made.": "支付未能完成。未完成支付。",
       "Network": "網路",
-      "Ethereum": "以太坊"
+      "Ethereum": "以太坊",
+      /* snapshot refund note translations 2026-12-22 */
+      "📸 The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "📸 快照需要支付 0.3 ETH。快照完畢後退還，不用等待 OpenSea 開放交易。",
+      "The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "快照需要支付 0.3 ETH。快照完畢後退還，不用等待 OpenSea 開放交易。",
+      "Please confirm the 0.3 ETH snapshot payment in your wallet.": "請在錢包中確認這筆 0.3 ETH 快照支付。",
+      "Snapshot": "快照"
   };
 
   var ja = {
@@ -738,7 +743,12 @@
       "The transaction was cancelled in the wallet. No payment was made.": "取引はウォレットでキャンセルされました。支払いは行われていません。",
       "The payment could not be completed. No payment was made.": "支払いを完了できませんでした。支払いは行われていません。",
       "Network": "ネットワーク",
-      "Ethereum": "Ethereum"
+      "Ethereum": "Ethereum",
+      /* snapshot refund note translations 2026-12-22 */
+      "📸 The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "📸 スナップショットには 0.3 ETH の支払いが必要です。スナップショット完了後に返金されます。OpenSea の取引開始を待つ必要はありません。",
+      "The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "スナップショットには 0.3 ETH の支払いが必要です。スナップショット完了後に返金されます。OpenSea の取引開始を待つ必要はありません。",
+      "Please confirm the 0.3 ETH snapshot payment in your wallet.": "ウォレットで 0.3 ETH のスナップショット支払いを確認してください。",
+      "Snapshot": "スナップショット"
   };
 
   var ko = {
@@ -1103,7 +1113,12 @@
       "The transaction was cancelled in the wallet. No payment was made.": "거래가 지갑에서 취소되었습니다. 결제가 이루어지지 않았습니다.",
       "The payment could not be completed. No payment was made.": "결제를 완료할 수 없습니다. 결제가 이루어지지 않았습니다.",
       "Network": "네트워크",
-      "Ethereum": "이더리움"
+      "Ethereum": "이더리움",
+      /* snapshot refund note translations 2026-12-22 */
+      "📸 The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "📸 스냅샷에는 0.3 ETH 결제가 필요합니다. 스냅샷이 완료되면 환불되며, OpenSea 거래 개시까지 기다릴 필요가 없습니다.",
+      "The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "스냅샷에는 0.3 ETH 결제가 필요합니다. 스냅샷이 완료되면 환불되며, OpenSea 거래 개시까지 기다릴 필요가 없습니다.",
+      "Please confirm the 0.3 ETH snapshot payment in your wallet.": "지갑에서 0.3 ETH 스냅샷 결제를 확인해 주세요.",
+      "Snapshot": "스냅샷"
   };
 
   var fr = {
@@ -1468,7 +1483,12 @@
       "The transaction was cancelled in the wallet. No payment was made.": "La transaction a été annulée dans le portefeuille. Aucun paiement n’a été effectué.",
       "The payment could not be completed. No payment was made.": "Le paiement n’a pas pu être effectué. Aucun paiement n’a été effectué.",
       "Network": "Réseau",
-      "Ethereum": "Ethereum"
+      "Ethereum": "Ethereum",
+      /* snapshot refund note translations 2026-12-22 */
+      "📸 The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "📸 Le snapshot nécessite un paiement de 0,3 ETH. Il sera remboursé une fois le snapshot terminé, sans attendre l’ouverture des échanges sur OpenSea.",
+      "The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "Le snapshot nécessite un paiement de 0,3 ETH. Il sera remboursé une fois le snapshot terminé, sans attendre l’ouverture des échanges sur OpenSea.",
+      "Please confirm the 0.3 ETH snapshot payment in your wallet.": "Veuillez confirmer le paiement de 0,3 ETH pour le snapshot dans votre portefeuille.",
+      "Snapshot": "Snapshot"
   };
 
   var es = {
@@ -1833,7 +1853,12 @@
       "The transaction was cancelled in the wallet. No payment was made.": "La transacción se canceló en la wallet. No se realizó ningún pago.",
       "The payment could not be completed. No payment was made.": "No se pudo completar el pago. No se realizó ningún pago.",
       "Network": "Red",
-      "Ethereum": "Ethereum"
+      "Ethereum": "Ethereum",
+      /* snapshot refund note translations 2026-12-22 */
+      "📸 The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "📸 El snapshot requiere un pago de 0,3 ETH. Se reembolsará cuando el snapshot se complete, sin necesidad de esperar a que OpenSea abra el trading.",
+      "The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "El snapshot requiere un pago de 0,3 ETH. Se reembolsará cuando el snapshot se complete, sin necesidad de esperar a que OpenSea abra el trading.",
+      "Please confirm the 0.3 ETH snapshot payment in your wallet.": "Confirma en tu wallet el pago de 0,3 ETH del snapshot.",
+      "Snapshot": "Snapshot"
   };
 
   var de = {
@@ -2198,7 +2223,12 @@
       "The transaction was cancelled in the wallet. No payment was made.": "Die Transaktion wurde in der Wallet abgebrochen. Es wurde keine Zahlung ausgeführt.",
       "The payment could not be completed. No payment was made.": "Die Zahlung konnte nicht abgeschlossen werden. Es wurde keine Zahlung ausgeführt.",
       "Network": "Netzwerk",
-      "Ethereum": "Ethereum"
+      "Ethereum": "Ethereum",
+      /* snapshot refund note translations 2026-12-22 */
+      "📸 The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "📸 Für den Snapshot ist eine Zahlung von 0,3 ETH erforderlich. Der Betrag wird nach Abschluss des Snapshots zurückerstattet, ohne dass auf die Öffnung des Handels auf OpenSea gewartet werden muss.",
+      "The snapshot requires a payment of 0.3 ETH. It will be refunded once the snapshot is complete, with no need to wait for OpenSea to open trading.": "Für den Snapshot ist eine Zahlung von 0,3 ETH erforderlich. Der Betrag wird nach Abschluss des Snapshots zurückerstattet, ohne dass auf die Öffnung des Handels auf OpenSea gewartet werden muss.",
+      "Please confirm the 0.3 ETH snapshot payment in your wallet.": "Bitte bestätige die Snapshot-Zahlung über 0,3 ETH in deiner Wallet.",
+      "Snapshot": "Snapshot"
   };
 
   var DICT = { "zh-TW": zhTW, "ja": ja, "ko": ko, "fr": fr, "es": es, "de": de };
